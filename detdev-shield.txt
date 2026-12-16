@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.16
-! Last modified: 2026-12-16 18:22 +07:00
+! Version: 2026.12.16.2
+! Last modified: 2026-12-16 18:45 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 1753 (Block: 1646 | Allow: 107)
+! Total Rules: 1798 (Block: 1691 | Allow: 107)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -1767,3 +1767,49 @@
 @@||v31.tiktokcdn.com^
 @@||v45.tiktokcdn.com^
 @@||v9.tiktokcdn.com^
+! ===== 6. Mobile HTTPDNS, Telemetry & App Trackers (Audited 2026-12-16) =====
+||mediation.pangle.io^
+||tnc0-normal-alisg.tiktokv.com^
+||tnc-boot.tiktokv.com^
+||tnc16-alisg.byteoversea.com^
+||tnc16-alisg.isnssdk.com^
+||tnc31-normal-alisg.isnssdk.com^
+||mon-va.byteoversea.com^
+||i.isnssdk.com^
+||log.tmtreader.com^
+||mssdk-s.byteintl.com^
+||log16-normal-alisg.tiktokv.com^
+||log22-normal-alisg.tiktokv.com^
+||rtlog16-normal-alisg.tiktokv.com^
+||rtlog22-normal-alisg.tiktokv.com^
+||httpdns.yunxinfw.com^
+||statistic-overseas.yunxinfw.com^
+||statistic.live.126.net^
+||detect-statistic.live.126.net^
+||abt-online.netease.im^
+||web-2.statscollector.sd-rtn.com^
+||statscollector-1.agora.io^
+||logservice.agora.io^
+||report-edge.agora.io^
+||logservice.wucall.xyz^
+||statscollector-1.wucall.xyz^
+||inapps.appsflyersdk.com^
+||launches.appsflyersdk.com^
+||u1gdzm-launches.appsflyersdk.com^
+||zqqmo2.cdn-settings.appsflyersdk.com^
+||g78lmu.cdn-settings.appsflyersdk.com^
+||app-measurement.com^
+||api2.branch.io^
+||firebase-settings.crashlytics.com^
+||crashlyticsreports-pa.googleapis.com^
+||api.yolesdk.com^
+||global-auni.checktrustworthiness.com^
+||client-tracking.omiapp.me^
+||logretrieve.omiapp.me^
+||abtest.omiapp.me^
+||doh.iq.com^
+||ibd-as-api.iq.com^
+||msg-intl.qy.net^
+||detaillog-global-dual.coolccloud.com^
+||logs.netflix.com^
+||android13.logs.netflix.com^

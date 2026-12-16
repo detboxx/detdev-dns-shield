@@ -5,7 +5,7 @@
 ## จุดเด่น
 - บล็อกโฆษณาในแอปมือถือ, Short-Drama / PineDrama, TikTok, Smart-TV และ Tracker ของค่ายมือถือ
 - มาพร้อม **Whitelist ธนาคารไทย แอปภาครัฐ และแอปยอดนิยม** เพื่อให้ใช้งานได้ลื่นไม่สะดุด (SCB, KBank, BBL, Krungsri, KTB, GSB, TTB, เป๋าตัง, ThaID, LINE, Shopee, Lazada, Grab ฯลฯ)
-- จำนวนกฎปัจจุบัน: **`1,753` กฎ** (`Block: 1,646` | `Allow: 107`)
+- จำนวนกฎปัจจุบัน: **`1,798` กฎ** (`Block: 1,691` | `Allow: 107`)
 
 ## URL สำหรับใส่ใน AdGuard Home (`Filters → DNS blocklists → Add blocklist`)
 
