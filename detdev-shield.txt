@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.19.1
-! Last modified: 2026-12-19 17:42 +07:00
+! Version: 2026.12.19.2
+! Last modified: 2026-12-19 18:53 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 1818 (Block: 1711 | Allow: 107)
+! Total Rules: 1893 (Block: 1783 | Allow: 110)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -119,8 +119,6 @@
 @@||connectivity.oppomobile.com^
 @@||connectivitycheck.android.com^
 @@||connectivitycheck.gstatic.com^
-@@||disneyplus.com^
-@@||facebook.com^
 @@||facebook.net^
 @@||fbcdn.net^
 @@||fbsbx.com^
@@ -130,11 +128,8 @@
 @@||gethornet.com^
 @@||global.market.xiaomi.com^
 @@||googlevideo.com^
-@@||grab.com^
 @@||grabtaxi.com^
 @@||gsb.or.th^
-@@||hotstar.com^
-@@||instagram.com^
 @@||kasikornbank.com^
 @@||kbank.com^
 @@||kplus.kasikornbank.com^
@@ -144,10 +139,6 @@
 @@||krungthainext.com^
 @@||ktb.co.th^
 @@||lazada.co.th^
-@@||lazada.com^
-@@||line-apps.com^
-@@||line-scdn.net^
-@@||line.me^
 @@||lineman.co.th^
 @@||lineman.line.me^
 @@||market.xiaomi.com^
@@ -159,7 +150,6 @@
 @@||music.youtube.com^
 @@||mymo.gsb.or.th^
 @@||naver.jp^
-@@||netflix.com^
 @@||nflximg.net^
 @@||nflxvideo.net^
 @@||paotang.com^
@@ -173,8 +163,6 @@
 @@||scb-easy.com^
 @@||scb.co.th^
 @@||scbeasy.com^
-@@||shopee.co.th^
-@@||shopeemobile.com^
 @@||shopeepay.co.th^
 @@||storiescdn.hornet.com^
 @@||telegram.org^
@@ -1860,3 +1848,71 @@
 @@||fizzopic.org^
 @@||fizzo.org^
 @@||melolostatic.com^
+! ===== 14. DetDev Zero-Ad-Leak Hardening & Cross-Log Audit (v2026.12.19.2) =====
+! --- Gap Closure (Local 31-list vs VPS 42-list) ---
+||footprints-pa.googleapis.com^
+||mup.amp.mcafee.com^
+||sdk.pushmessage.samsung.com^
+||a.nel.cloudflare.com^
+||abtest-sg.byteoversea.com^
+||poll.gras.samsungdm.com^
+||locationhistory-pa.googleapis.com^
+! --- Unmasked Mobile/Web Ad SDKs & Telemetry ---
+||ingest.appcenter.ms^
+||ureca.samsungapps.com^
+||api.samsungconsent.com^
+||events-dra.op.dbankcloud.com^
+||events.my-imcloud.com^
+||api.oaistatsig.com^
+||assets.adobedtm.com^
+||data-rep.livetech.shopee.co.th^
+||*cupid*.iq.com^
+||mail-ads.google.com^
+||ohttp.ads.brave.com^
+||firebaseinappmessaging.googleapis.com^
+||feedback-pa.googleapis.com^
+||feedback-pa.clients6.google.com^
+||sparklexads.com^
+||atb-stats-api.bigolive.tv^
+||*collector-heimdall.nmn.io^
+||download-event-track-709322174368.us-central1.run.app^
+||vulcan5.branch.io^
+||moengage.com^
+||useinsider.com^
+||onesignal.com^
+||log.tailscale.com^
+||*-ad-*.ibyteimg.com^
+! --- Xiaomi / MIUI / OPPO / Huawei OEM Ads & Bloat ---
+||ot.miui.com^
+||newsfeed-s.api.intl.miui.com^
+||sgp-push.api.intl.miui.com^
+||appvault-s.api.intl.miui.com^
+||sgp-b1screen.api.intl.miui.com^
+||auth-engine.sec.intl.miui.com^
+||virus-engine.sec.intl.miui.com^
+||adx.ads.oppomobile.com^
+! --- Major Platform Ad/Analytics Subdomains (Guaranteed Zero-Leak) ---
+||ads.google.com^
+||analytics.google.com^
+||iadsdk.apple.com^
+||api-adservices.apple.com^
+||browser.events.data.microsoft.com^
+||adeventtracker.spotify.com^
+||ads-api.twitter.com^
+||analytics.twitter.com^
+||ads-api.x.com^
+||analytics.x.com^
+||ads-dai.trueid.net^
+||imp-dai.trueid.net^
+! --- Surgical App-Core Whitelist (Zero Breakage for Thai Apps & Playback) ---
+@@||graph.facebook.com^
+@@||graph.instagram.com^
+@@||graph-fallback.instagram.com^
+@@||msdk.shopee.co.th^
+@@||df.infra.sz.shopee.co.th^
+@@||acs-m.lazada.sg^
+@@||jmacs-m.lazada.co.th^
+@@||msgacs-m.lazada.co.th^
+@@||data.video.iqiyi.com^
+@@||data6.video.iqiyi.com^
+@@||cache.video.iqiyi.com^
