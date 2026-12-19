@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.18.1
-! Last modified: 2026-12-18 07:38 +07:00
+! Version: 2026.12.19.1
+! Last modified: 2026-12-19 17:42 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
@@ -1834,3 +1834,29 @@
 ||tnc*-*.byteoversea.com^
 ||patronus.idata.shopeemobile.com^
 ||ubt.tracking.shopee.co.th^
+! ===== PineDrama, Melolo, BigoAds Cloaked & Mobile SDK Update (2026-12-19) =====
+||bit-cloud.com^
+||gov-static.tech^
+||tnc*.isnssdk.com^
+||mssdk*.tiktokv.com^
+||libra*.tiktokv.com^
+||bsync*.tiktokv.com^
+||mon*.byteintlapi.com^
+||log*.byteintlapi.com^
+||libravm*.byteintlapi.com^
+||log*.tmtreader.com^
+||mon*.tmtreader.com^
+||ad.tmtreader.com^
+||ads.tmtreader.com^
+||mon.pinedrama.com^
+||mon.ttmd.video^
+||adukwai.com^
+||openinstallsdk.com^
+||openinstall.io^
+||promotion.kachi.chat^
+||frontmon-sysop.bigo.sg^
+||ta-https-api.bigolive.tv^
+@@||vod-urls-mya.byteintlapi.com^
+@@||fizzopic.org^
+@@||fizzo.org^
+@@||melolostatic.com^
