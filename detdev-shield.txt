@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.20.8
-! Last modified: 2026-12-20 17:46 +07:00
+! Version: 2026.12.20.9
+! Last modified: 2026-12-20 17:54 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 2187 (Block: 1811 | Allow: 376)
+! Total Rules: 2189 (Block: 1814 | Allow: 375)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -2003,7 +2003,6 @@
 @@||search*.tiktokv.com^$important
 @@||tnc*.tiktokv.com^$important
 @@||gecko*.tiktokv.com^$important
-@@||lf*-gecko*.tiktokcdn.com^$important
 @@||capcut.com^$important
 @@||lemon8-app.com^$important
 @@||obs.line-scdn.net^$important
@@ -2219,3 +2218,7 @@
 @@||account.xiaomi.com^$important
 ! ===== 13. Dec 20 17:45 Hourly Audit: Umlaut insightCore Background Telemetry Upload SDK =====
 ||c0nnectthed0ts.com^
+! ===== 14. Dec 20 17:51 Fix: Block Melolo/TTAM Gecko Ad-Overlay Shell (Prevents Frozen Blank Ad Screen) =====
+||lf-main-gecko-source.tiktokcdn.com^$important
+||lf*-gecko*.tiktokcdn.com^$important
+||sf*-gecko*.tiktokcdn.com^$important
