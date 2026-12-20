@@ -1,0 +1,8 @@
+# DetDev Verified Direct-IP Ad-Bypass Shield
+# Source: Curated from Home Cluster (Node 0) + AdGuard VPN Forensic Logs
+# Format: One verified pure-ad IPv4 address per line (ZERO shared legit/CDN IPs!)
+# Used by: Home Router PANGLE_IP_SHIELD (iptables SYN reset) & mirrored into detdev-shield.txt (AdGuard Home IP-response block)
+# Version: 2026.12.20.5
+# Last modified: 2026-12-20 15:04 +07:00
+71.18.93.239
+71.18.93.248
