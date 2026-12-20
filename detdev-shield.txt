@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.20.15
-! Last modified: 2026-12-20 21:11 +07:00
+! Version: 2026.12.20.16
+! Last modified: 2026-12-20 22:49 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3514 (Block: 2696 | Allow: 818)
+! Total Rules: 3515 (Block: 2698 | Allow: 817)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -3160,7 +3160,6 @@
 @@||cpall.co.th^$important
 @@||customs.go.th^$important
 @@||d1c7ga001d8snw.cloudfront.net^$important
-@@||d1tru86qrby720.cloudfront.net^$important
 @@||d34ry6ebj4166j.cloudfront.net^$important
 @@||d3ein8cez2g7jh.cloudfront.net^$important
 @@||d3szda2mljgdyp.cloudfront.net^$important
@@ -3552,3 +3551,6 @@
 ||wizaly.com^$important
 ||keyade.com^$important
 @@||homedot.ws.in.th^$important
+! ===== 20. Dec 20 22:45 Hourly Audit #9: Cloaked In-App Ad Mediation Fallback & Rayjump/AppLovin CloudFront Ad Bucket =====
+||chargeitothegame.com^$important
+||d1tru86qrby720.cloudfront.net^$important
