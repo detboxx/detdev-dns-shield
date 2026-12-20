@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.20.10
-! Last modified: 2026-12-20 19:06 +07:00
+! Version: 2026.12.20.11
+! Last modified: 2026-12-20 19:47 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 2197 (Block: 1821 | Allow: 376)
+! Total Rules: 2225 (Block: 1849 | Allow: 376)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -635,7 +635,6 @@
 ||cloudconf-app-ve.heytapmobile.com^
 ||cloudconf-app-vn.heytapmobile.com^
 ||cloudconf-app-za.heytapmobile.com^
-||cloudflare-dns.com^
 ||cloudi-in.browser.heytapmobile.com^
 ||cloudi-sg.browser.heytapmobile.com^
 ||cloudi-th.browser.heytapmobile.com^
@@ -2231,3 +2230,33 @@
 ||p16-ad*.tiktokcdn.com^$important
 ||p19-ad*.tiktokcdn.com^$important
 @@||p19-common-sign.tiktokcdn.com^$important
+! ===== 16. Dec 20 Layer-3 DoH/DDR Anti-Bypass Shield (Forces Local/Own DoT+DoH+DoQ Only) =====
+||_dns.resolver.arpa^$important
+||use-application-dns.net^$important
+||mask.icloud.com^$important
+||mask-h2.icloud.com^$important
+||dns.google^$important
+||dns.google.com^$important
+||dns64.dns.google^$important
+||cloudflare-dns.com^$important
+||one.one.one.one^$important
+||mozilla.cloudflare-dns.com^$important
+||chrome.cloudflare-dns.com^$important
+||family.cloudflare-dns.com^$important
+||security.cloudflare-dns.com^$important
+||dns.quad9.net^$important
+||dns9.quad9.net^$important
+||dns10.quad9.net^$important
+||dns11.quad9.net^$important
+||doh.opendns.com^$important
+||dns.opendns.com^$important
+||doh.familyshield.opendns.com^$important
+||dns.nextdns.io^$important
+||doh.pub^$important
+||sm2.doh.pub^$important
+||dns.alidns.com^$important
+||doh.360.cn^$important
+||doh.dns.sb^$important
+||dns.switch.ch^$important
+||doh.cleanbrowsing.org^$important
+||dns.controld.com^$important
