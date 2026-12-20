@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.20.2
-! Last modified: 2026-12-20 14:24 +07:00
+! Version: 2026.12.20.3
+! Last modified: 2026-12-20 14:26 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 1921 (Block: 1809 | Allow: 112)
+! Total Rules: 1920 (Block: 1808 | Allow: 112)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -85,13 +85,12 @@
 ||sf-ssp.tiktokcdn.com^
 ||sf-ssp-sg.tiktokcdn.com^
 ! ===== 8. Dec 20 Audit: AdGuard VPN 4-File Deep-Scan (Meta NTS, Wiseplay SDK, Samsung Rubin, Lazada, Shopee & Mobile Ads) =====
-||traffic-nts-ip-assoc.xz.fbcdn.net^
-||traffic-nts-ip-assoc.xy.fbcdn.net^
+||traffic-nts-ip-assoc.xz.fbcdn.net^$important
+||traffic-nts-ip-assoc.xy.fbcdn.net^$important
 ||opensignal-api.opensignal.com^
 ||data-api-prod.opensignal.com^
 ||crowd-umlaut.com^
 ||api.rb.sbixby.com^
-||jmacs-m.lazada.co.th^
 ||mon*-*.tiktokv.com^
 ||tracking.shopee.co.th^
 ||log-collector.shopee.co.th^
