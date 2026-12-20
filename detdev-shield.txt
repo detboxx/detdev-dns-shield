@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.20.16
-! Last modified: 2026-12-20 22:49 +07:00
+! Version: 2026.12.21.1
+! Last modified: 2026-12-21 00:56 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3515 (Block: 2698 | Allow: 817)
+! Total Rules: 3512 (Block: 2695 | Allow: 817)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -2615,7 +2615,6 @@
 ||globoost.sg^$important
 ||glow.chefdice.xyz^$important
 ||gmxchxpt.tjhdgm.com^$important
-||go-updater-1830831421.us-west-2.elb.amazonaws.com^$important
 ||googleads.g.doubleclick.net^$important
 ||googleadservices.com^$important
 ||googlesyndication.com^$important
@@ -2749,8 +2748,6 @@
 ||mtrace.qq.com^$important
 ||ndcpp-os.com^$important
 ||nend.net^$important
-||nlb-uo231cms7bji7g2doh.ap-southeast-1.nlb.aliyuncsslbintl.com^$important
-||nlb-vhvlpepi34c8e0aa4x.ap-southeast-1.nlb.aliyuncsslbintl.com^$important
 ||nmetrics.samsung.com^$important
 ||noss.litatom.com^$important
 ||notice.pinedrama.com^$important
