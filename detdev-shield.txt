@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.19.3
-! Last modified: 2026-12-19 19:03 +07:00
+! Version: 2026.12.20.1
+! Last modified: 2026-12-20 07:06 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 1896 (Block: 1786 | Allow: 110)
+! Total Rules: 1901 (Block: 1789 | Allow: 112)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -1920,3 +1920,10 @@
 ||uts-front.line-apps.com^
 ||pubsub.googleapis.com^
 ||api.nextgen.verve.net^
+! ===== 16. Overnight 5-Node Audit Polish (v2026.12.20.1) =====
+||sdk.crowd-umlaut.com^
+||report.chatbot.shopee.sg^
+||*-dnsotls-ds.metric.gstatic.com^
+! --- Chrome / Android WebView / Play Store Download Redirectors ---
+@@||edgedl.me.gvt1.com^
+@@||redirector.gvt1.com^
