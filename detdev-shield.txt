@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.20.13
-! Last modified: 2026-12-20 20:47 +07:00
+! Version: 2026.12.20.14
+! Last modified: 2026-12-20 21:08 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3506 (Block: 2687 | Allow: 819)
+! Total Rules: 3516 (Block: 2696 | Allow: 820)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -2231,7 +2231,7 @@
 @@||p19-common-sign.tiktokcdn.com^$important
 ! ===== 16. Dec 20 Layer-3 DoH/DDR Anti-Bypass Shield (Forces Local/Own DoT+DoH+DoQ Only) =====
 ||_dns.resolver.arpa^$important
-||use-application-dns.net^$important
+||use-application-dns.net^$dnsrewrite=NXDOMAIN
 ||mask.icloud.com^$important
 ||mask-h2.icloud.com^$important
 ||dns.google^$important
@@ -3543,3 +3543,14 @@
 ||trovezen.click^$important
 ||wburrowpu.link^$important
 ||officereaderpdfpptexcel.com^$important
+! ===== 19. Cyber-Engineering System 5: CNAME Cloaking Roots & BytePlus VOD Safe Allow =====
+@@||byteplusvod.com^
+||omtrdc.net^$important
+||2o7.net^$important
+||demdex.net^$important
+||adobedtm.com^$important
+||eulerian.net^$important
+||at-o.net^$important
+||dnsdelegation.io^$important
+||wizaly.com^$important
+||keyade.com^$important
