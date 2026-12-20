@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.20.3
-! Last modified: 2026-12-20 14:26 +07:00
+! Version: 2026.12.20.4
+! Last modified: 2026-12-20 14:35 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 1920 (Block: 1808 | Allow: 112)
+! Total Rules: 1938 (Block: 1826 | Allow: 112)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -104,6 +104,25 @@
 ||beacons*.gvt3.com^
 ||fundingchoicesmessages.google.com^
 ||static.cloudflareinsights.com^
+! ===== 9. Dec 20 Melolo Zero-Ad Patch (TikTok Ads Manager TTAM, Pangle Video Ad CDN & ByteDance HTTPDNS) =====
+||*-ttam-*.ibyteimg.com^$important
+||*-ttam-*.tiktokcdn.com^$important
+||*-ttam-*.tiktokcdn-us.com^$important
+||*-ttam-*.ibytedtos.com^$important
+||v*-default.tiktokcdn.com^$important
+||v*-default.tiktokcdn-us.com^$important
+||v*-default.tiktokcdn-eu.com^$important
+||sf16-sg.tiktokcdn.com^$important
+||sf16-va.tiktokcdn.com^$important
+||sf19-sg.tiktokcdn.com^$important
+||sf19-va.tiktokcdn.com^$important
+||httpdns.bytedance.com^$important
+||httpdns.isnssdk.com^$important
+||httpdns.*.bytedance.com^$important
+||httpdns.*.isnssdk.com^$important
+||httpdns.*.tmtreader.com^$important
+||httpdns.*.pangle.io^$important
+||dig.bdurl.net^$important
 ! ===== 3. Immunity Whitelist (Guarantees 0% Breakage for Videos & Apps) =====
 @@||api.pinedrama.com^
 @@||api-va.pinedrama.com^
