@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.21.2
-! Last modified: 2026-12-21 09:29 +07:00
+! Version: 2026.12.22.1
+! Last modified: 2026-12-22 18:56 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3518 (Block: 2701 | Allow: 817)
+! Total Rules: 3480 (Block: 2555 | Allow: 925)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -252,7 +252,6 @@
 ||adfs.heytap.com^
 ||adfs.heytapmobi.com^
 ||adinfo.startappservice.com^
-||adjust.com^
 ||adkwai.com^
 ||adlog.heytap.com^
 ||adlog.oppomobile.com^
@@ -392,14 +391,12 @@
 ||api.competition.intl.miui.com^
 ||api.content.intl.miui.com^
 ||api.developer.xiaomi.com^
-||api.device.xiaomi.net^
 ||api.game.intl.miui.com^
 ||api.hybrid.xiaomi.com^
 ||api.installer.xiaomi.com^
 ||api.jr.mi.com^
 ||api.launcher.intl.miui.com^
 ||api.mintbrs.intl.miui.com^
-||api.miui.security.xiaomi.com^
 ||api.mixpanel.com^
 ||api.muc.intl.miui.com^
 ||api.pubnative.net^
@@ -415,14 +412,10 @@
 ||api2.amplitude.com^
 ||apisnd.heytapmobi.com^
 ||apmplus.volces.com^
-||app.adjust.com^
-||app.appsflyer.com^
-||app.link^
 ||app.migc.xiaomi.com^
 ||app.miui.com^
 ||app.xiaomi.com^
 ||appconf.heytapdownload.com^
-||appsflyersdk.com^
 ||appstore-trace-h5sdk.vivo.com.cn^
 ||appstore.cdn.pandora.xiaomi.com^
 ||appstore.pandora.xiaomi.com^
@@ -481,7 +474,6 @@
 ||box.pandora.xiaomi.com^
 ||bpu.samsungelectronics.com^
 ||br-p.vivoglobal.com^
-||branch.io^
 ||browser-api-br.heytapmobile.com^
 ||browser-api-fr.heytapmobile.com^
 ||browser-api-gl.heytapmobile.com^
@@ -771,10 +763,6 @@
 ||dls.di.runestone.samsung.com^
 ||dnkeeper.dbankcloud.com^
 ||dnkeeper.platform.dbankcloud.cn^
-||dns.adguard-dns.com^
-||doh.cleanbrowsing.org^
-||doh.mullvad.net^
-||doh.tiar.app^
 ||download-samsung.dtignite.com^
 ||dpu.samsungelectronics.com^
 ||dragate-br.dc.oppomobile.com^
@@ -1333,7 +1321,6 @@
 ||req.startappservice.com^
 ||resolver.gslb.mi-idc.com^
 ||resolver.mi.xiaomi.com^
-||resolver.msg.global.xiaomi.net^
 ||revenuehits.com^
 ||richads.com^
 ||richpush.co^
@@ -1402,11 +1389,9 @@
 ||samsungafrica.demdex.net^
 ||samsungafrica.tt.omtrdc.net^
 ||samsungallstore.com^
-||samsungau.api.useinsider.com^
 ||samsungau.demdex.net^
 ||samsungbenelux.tt.omtrdc.net^
 ||samsungbrazil.demdex.net^
-||samsungca.api.useinsider.com^
 ||samsungcanada.demdex.net^
 ||samsungcanada.tt.omtrdc.net^
 ||samsungcard.data.adobedc.net^
@@ -1420,60 +1405,32 @@
 ||samsungeucdm.demdex.net^
 ||samsungeucdm.tt.omtrdc.net^
 ||samsungeverland.demdex.net^
-||samsunghk.api.useinsider.com^
 ||samsunghq.demdex.net^
-||samsungid.api.useinsider.com^
 ||samsungindiaelectronics.demdex.net^
 ||samsungindonesia.demdex.net^
-||samsungiraq.api.useinsider.com^
 ||samsungjapan.demdex.net^
-||samsungjordan.api.useinsider.com^
 ||samsungkorea.tt.omtrdc.net^
-||samsungkr.api.useinsider.com^
-||samsungksa.api.useinsider.com^
 ||samsunglatam.demdex.net^
 ||samsunglatam.tt.omtrdc.net^
 ||samsunglevant.demdex.net^
 ||samsunglife.demdex.net^
-||samsungmalaysia.api.useinsider.com^
 ||samsungmena.tt.omtrdc.net^
 ||samsungnorthamerica.sc.omtrdc.net^
 ||samsungott.sora.yoyi.com.cn^
-||samsungpakistan.api.useinsider.com^
-||samsungph.api.useinsider.com^
 ||samsungr.com^
 ||samsungrm.com^
 ||samsungrum.beusable.net^
-||samsungsamcol.api.useinsider.com^
-||samsungsamcolepp.api.useinsider.com^
-||samsungsavinaepp.api.useinsider.com^
 ||samsungscript.beusable.net^
 ||samsungseao.demdex.net^
 ||samsungseao.tt.omtrdc.net^
-||samsungsebnbg.api.useinsider.com^
-||samsungsebnnl.api.useinsider.com^
 ||samsungsec.demdex.net^
-||samsungseda.api.useinsider.com^
-||samsungsem.api.useinsider.com^
-||samsungsemepp.api.useinsider.com^
-||samsungsepr.api.useinsider.com^
-||samsungseromro.api.useinsider.com^
-||samsungsesarepp.api.useinsider.com^
-||samsungsetkepp.api.useinsider.com^
-||samsungsingapore.api.useinsider.com^
 ||samsungspain.demdex.net^
-||samsungth.api.useinsider.com^
 ||samsungthailand.demdex.net^
-||samsungtseepp.api.useinsider.com^
-||samsungturkey.api.useinsider.com^
 ||samsungturkey.demdex.net^
 ||samsungturkey.tt.omtrdc.net^
 ||samsungtv-d.openx.net^
 ||samsungtvads.com^
-||samsunguk.api.useinsider.com^
 ||samsungus.tt.omtrdc.net^
-||samsungusa.api.useinsider.com^
-||samsungvn.api.useinsider.com^
 ||sau-server-eu.allawnos.com^
 ||sau-server-in.allawnos.com^
 ||sau-server-sg.allawnos.com^
@@ -1504,7 +1461,6 @@
 ||sec.resource.xiaomi.net^
 ||secure.report.iss.xiaomi.com^
 ||securepubads.g.doubleclick.net^
-||sentry-prod.branch.io^
 ||sentry.be.xiaomi.com^
 ||serve.popads.net^
 ||servserv.mgid.com^
@@ -1621,7 +1577,6 @@
 ||trace.allawnos.com^
 ||trace.vector-noxus.com^
 ||trace.vivo.com^
-||track.appsflyer.com^
 ||track.heytap.com^
 ||track.pinedrama.com^
 ||track.ttmd.video^
@@ -1681,7 +1636,6 @@
 ||video-api-ru.heytapmobile.com^
 ||video-stats.l.google.com^
 ||video.kts.g.mi.com^
-||view.adjust.com^
 ||volceapplog.com^
 ||volcengine.com^
 ||volces.com^
@@ -1689,7 +1643,6 @@
 ||vortex.data.microsoft.com^
 ||vrvm.com^
 ||vtag.vivo.com.cn^
-||vulcan3.branch.io^
 ||w.pandora.xiaomi.com^
 ||w88*.com^
 ||wap.game.xiaomi.com^
@@ -1779,7 +1732,6 @@
 ||appmetrica.yandex.net^
 ||mobile.yandex.net^
 ||in.appcenter.ms^
-||2gbelh-cdn-settings.appsflyersdk.com^
 @@||v16.tiktokcdn.com^
 @@||v31.tiktokcdn.com^
 @@||v45.tiktokcdn.com^
@@ -1808,15 +1760,6 @@
 ||report-edge.agora.io^
 ||logservice.wucall.xyz^
 ||statscollector-1.wucall.xyz^
-||inapps.appsflyersdk.com^
-||launches.appsflyersdk.com^
-||u1gdzm-launches.appsflyersdk.com^
-||zqqmo2.cdn-settings.appsflyersdk.com^
-||g78lmu.cdn-settings.appsflyersdk.com^
-||app-measurement.com^
-||api2.branch.io^
-||firebase-settings.crashlytics.com^
-||crashlyticsreports-pa.googleapis.com^
 ||api.yolesdk.com^
 ||global-auni.checktrustworthiness.com^
 ||client-tracking.omiapp.me^
@@ -1829,16 +1772,9 @@
 ||logs.netflix.com^
 ||android13.logs.netflix.com^
 ! ===== 7. Dec 17 Audit: Chinese Fingerprinting, Adjust.io & Mobile Telemetry =====
-||fengkongcloud.com^
-||adjust.io^
-||adjust.net.in^
-||adjust.world^
 ||tracking.litatom.com^
 ||eventknock.com^
-||firebaselogging.googleapis.com^
-||firebaselogging-pa.googleapis.com^
 ||mobile.events.data.microsoft.com^
-||ly.my.sentry.io^
 ||log*-*.tiktokv.com^
 ||log*.byteoversea.com^
 ||rtlog*.tiktokv.com^
@@ -1872,34 +1808,23 @@
 ! --- Gap Closure (Local 31-list vs VPS 42-list) ---
 ||footprints-pa.googleapis.com^
 ||mup.amp.mcafee.com^
-||sdk.pushmessage.samsung.com^
-||a.nel.cloudflare.com^
 ||abtest-sg.byteoversea.com^
-||poll.gras.samsungdm.com^
 ||locationhistory-pa.googleapis.com^
 ! --- Unmasked Mobile/Web Ad SDKs & Telemetry ---
 ||ingest.appcenter.ms^
-||ureca.samsungapps.com^
-||api.samsungconsent.com^
 ||events-dra.op.dbankcloud.com^
 ||events.my-imcloud.com^
 ||api.oaistatsig.com^
-||assets.adobedtm.com^
 ||data-rep.livetech.shopee.co.th^
 ||*cupid*.iq.com^
 ||mail-ads.google.com^
 ||ohttp.ads.brave.com^
-||firebaseinappmessaging.googleapis.com^
 ||feedback-pa.googleapis.com^
 ||feedback-pa.clients6.google.com^
 ||sparklexads.com^
 ||atb-stats-api.bigolive.tv^
 ||*collector-heimdall.nmn.io^
 ||download-event-track-709322174368.us-central1.run.app^
-||vulcan5.branch.io^
-||moengage.com^
-||useinsider.com^
-||onesignal.com^
 ||log.tailscale.com^
 ||*-ad-*.ibyteimg.com^
 ! --- Xiaomi / MIUI / OPPO / Huawei OEM Ads & Bloat ---
@@ -1908,8 +1833,6 @@
 ||sgp-push.api.intl.miui.com^
 ||appvault-s.api.intl.miui.com^
 ||sgp-b1screen.api.intl.miui.com^
-||auth-engine.sec.intl.miui.com^
-||virus-engine.sec.intl.miui.com^
 ||adx.ads.oppomobile.com^
 ! --- Major Platform Ad/Analytics Subdomains (Guaranteed Zero-Leak) ---
 ||ads.google.com^
@@ -1938,7 +1861,6 @@
 @@||cache.video.iqiyi.com^
 ! ===== 15. Latest VPN Log 18:51 Surgical Blocks (v2026.12.19.3) =====
 ||uts-front.line-apps.com^
-||pubsub.googleapis.com^
 ||api.nextgen.verve.net^
 ! ===== 16. Overnight 5-Node Audit Polish (v2026.12.20.1) =====
 ||sdk.crowd-umlaut.com^
@@ -2226,36 +2148,6 @@
 ||p16-ad*.tiktokcdn.com^$important
 ||p19-ad*.tiktokcdn.com^$important
 @@||p19-common-sign.tiktokcdn.com^$important
-! ===== 16. Dec 20 Layer-3 DoH/DDR Anti-Bypass Shield (Forces Local/Own DoT+DoH+DoQ Only) =====
-||_dns.resolver.arpa^$important
-||use-application-dns.net^$dnsrewrite=NXDOMAIN
-||mask.icloud.com^$important
-||mask-h2.icloud.com^$important
-||dns.google^$important
-||dns.google.com^$important
-||dns64.dns.google^$important
-||cloudflare-dns.com^$important
-||one.one.one.one^$important
-||mozilla.cloudflare-dns.com^$important
-||chrome.cloudflare-dns.com^$important
-||family.cloudflare-dns.com^$important
-||security.cloudflare-dns.com^$important
-||dns.quad9.net^$important
-||dns9.quad9.net^$important
-||dns10.quad9.net^$important
-||dns11.quad9.net^$important
-||doh.opendns.com^$important
-||dns.opendns.com^$important
-||doh.familyshield.opendns.com^$important
-||dns.nextdns.io^$important
-||doh.pub^$important
-||sm2.doh.pub^$important
-||dns.alidns.com^$important
-||doh.360.cn^$important
-||doh.dns.sb^$important
-||dns.switch.ch^$important
-||doh.cleanbrowsing.org^$important
-||dns.controld.com^$important
 ! ===== 17. Dec 20 Phase-1 Unified Single-Source-of-Truth Migration (Curated Drama/App Blocks & Thai Allows) =====
 ||tracking.shopee.co.th^$important
 ||*.pangolin-sdk*.com^$important
@@ -2315,9 +2207,6 @@
 ||*tradplusad.com^$important
 ||*unityads.unity3d.com^$important
 ||*volcead*^$important
-||000661921cf8436c.d535.140-245-54-20.asertdnsresearch.com^$important
-||00066257e5df7633.0d1e.140-245-32-75.asertdnsresearch.com^$important
-||1797209959621030.2440354305.2364874827.65539.62321.614858752.any.dnsjedi.org^$important
 ||2mdn.net^$important
 ||33across.com^$important
 ||6570ec4c00-mfaf-events.adldigitalservice.com^$important
@@ -2340,7 +2229,6 @@
 ||ad-format-*.tiktokv.com^$important
 ||ad-instantpage-*.tiktokv.com^$important
 ||ad-stir.com^$important
-||ad.ais.co.th^$important
 ||ad.bilibili.tv^$important
 ||ad.bugaboo.tv^$important
 ||ad.byteoversea.com^$important
@@ -2396,7 +2284,6 @@
 ||ads-frontier.tiktok.com^$important
 ||ads-sg.tiktok.com^$important
 ||ads-va.tiktok.com^$important
-||ads.ais.co.th^$important
 ||ads.bilibili.tv^$important
 ||ads.bugaboo.tv^$important
 ||ads.byteoversea.com^$important
@@ -2447,7 +2334,6 @@
 ||android13.logs.netflix.com^$important
 ||anymind360.com^$important
 ||anythinktech.com^$important
-||api-3d79c516-53bc-4649-bc91-0720bd720aa2.calls.sendbird.com^$important
 ||api-ad*.tiktok.com^$important
 ||api-ad*.tiktokv.com^$important
 ||api-ad.mydramawave.com^$important
@@ -2457,7 +2343,6 @@
 ||api-ad.ttmd.video^$important
 ||api-log.pinedrama.com^$important
 ||api-log.ttmd.video^$important
-||api-pushnex.gosoft.co.th^$important
 ||api-va.tmtreader.com^$important
 ||api.ad.intl.xiaomi.com^$important
 ||api.adldigitalservice.com^$important
@@ -2467,19 +2352,15 @@
 ||api.somatch.media^$important
 ||api.tradplusad.com^$important
 ||api.yolesdk.com^$important
-||api2.branch.io^$important
 ||api22-normal-mya.tmtreader.com^$important
 ||api22-normal-quic-alisg.tmtreader.com^$important
 ||api22-normal-quic-useast1a.tmtreader.com^$important
 ||apmplus.volces.com^$important
-||app-measurement.com^$important
 ||app-measurement.tiktok.com^$important
-||app.adjust.com^$important
 ||appier.com^$important
 ||appier.net^$important
 ||applovin.com^$important
 ||applvn.com^$important
-||appsflyersdk.com^$important
 ||appsgrowthpromo-pa.googleapis.com^$important
 ||assets.applovin.com^$important
 ||assets.inmobicdn.net^$important
@@ -2512,7 +2393,6 @@
 ||buzzvil.com^$important
 ||byteadverts.com^$important
 ||c.gdt.qq.com^$important
-||camp-next-user-campaign.infinitaskt.com^$important
 ||casalemedia.com^$important
 ||cauly.co.kr^$important
 ||cauly.net^$important
@@ -2532,7 +2412,6 @@
 ||chartboost.com^$important
 ||chatbot-v2.netdesigngroup.com^$important
 ||check.rayjump.com^$important
-||clevertap-prod.com^$important
 ||clickadu.com^$important
 ||clickforce.com.tw^$important
 ||client-tracking.omiapp.me^$important
@@ -2544,7 +2423,6 @@
 ||config.unityads.unity3d.com^$important
 ||configure.rayjump.com^$important
 ||contentfiltering.truecybersecure.com^$important
-||crashlyticsreports-pa.googleapis.com^$important
 ||criteo.com^$important
 ||criteo.net^$important
 ||crs-event.line.me^$important
@@ -2569,8 +2447,6 @@
 ||dm.pstatp.com^$important
 ||dm.snssdk.com^$important
 ||dmpcdn.com^$important
-||dns-udp-scan-0.io.internetdata.io^$important
-||dns.qq.com^$important
 ||doh.iq.com^$important
 ||doubleclick.net^$important
 ||doubleverify.com^$important
@@ -2592,7 +2468,6 @@
 ||feed.kachi.chat^$important
 ||feed.livo.chat^$important
 ||files-2.modyolo.com^$important
-||firebase-settings.crashlytics.com^$important
 ||five-corp.com^$important
 ||fluct.jp^$important
 ||freeapk.mobi^$important
@@ -2662,7 +2537,6 @@
 ||innity.com^$important
 ||innity.net^$important
 ||innote.com^$important
-||ip.parrotdns.com^$important
 ||ironsrc.com^$important
 ||ironsrc.mobi^$important
 ||iyes.youku.com^$important
@@ -2756,7 +2630,6 @@
 ||ogads-pa.googleapis.com^$important
 ||onead.com.tw^$important
 ||onead.pro^$important
-||onetrust.io^$important
 ||open.e.kuaishou.com^$important
 ||openx.net^$important
 ||oth.eve.mdt.qq.com^$important
@@ -2878,7 +2751,6 @@
 ||sigmob.cn^$important
 ||sigmob.com^$important
 ||smaato.net^$important
-||small.oisd.nl^$important
 ||smetrics.samsung.com^$important
 ||sms24.me^$important
 ||snssdk1180.onelink.me^$important
@@ -3015,37 +2887,25 @@
 ||promotion.kachi.chat^$important
 ||footprints-pa.googleapis.com^$important
 ||mup.amp.mcafee.com^$important
-||sdk.pushmessage.samsung.com^$important
-||a.nel.cloudflare.com^$important
 ||abtest-sg.byteoversea.com^$important
-||poll.gras.samsungdm.com^$important
 ||locationhistory-pa.googleapis.com^$important
 ||in.appcenter.ms^$important
 ||ingest.appcenter.ms^$important
-||ureca.samsungapps.com^$important
-||api.samsungconsent.com^$important
 ||adx-dra.op.dbankcloud.com^$important
 ||events-dra.op.dbankcloud.com^$important
 ||events.my-imcloud.com^$important
 ||api.oaistatsig.com^$important
-||assets.adobedtm.com^$important
 ||data-rep.livetech.shopee.co.th^$important
 ||*cupid*.iq.com^$important
 ||ibd-as-api.iq.com^$important
 ||mail-ads.google.com^$important
 ||ohttp.ads.brave.com^$important
-||firebaseinappmessaging.googleapis.com^$important
 ||feedback-pa.googleapis.com^$important
 ||feedback-pa.clients6.google.com^$important
 ||sparklexads.com^$important
 ||atb-stats-api.bigolive.tv^$important
 ||*collector-heimdall.nmn.io^$important
 ||download-event-track-709322174368.us-central1.run.app^$important
-||vulcan3.branch.io^$important
-||vulcan5.branch.io^$important
-||moengage.com^$important
-||useinsider.com^$important
-||onesignal.com^$important
 ||log.tailscale.com^$important
 ||*-ad-*.ibyteimg.com^$important
 ||lf16-pangle.ibytedtos.com^$important
@@ -3055,8 +2915,6 @@
 ||sgp-push.api.intl.miui.com^$important
 ||appvault-s.api.intl.miui.com^$important
 ||sgp-b1screen.api.intl.miui.com^$important
-||auth-engine.sec.intl.miui.com^$important
-||virus-engine.sec.intl.miui.com^$important
 ||adx.ads.oppomobile.com^$important
 ||adsfs.oppomobile.com^$important
 ||ads.oppomobile.com^$important
@@ -3087,7 +2945,6 @@
 ||aaasdk.dmpcdn.com^$important
 ||sdk.crowd-umlaut.com^$important
 ||report.chatbot.shopee.sg^$important
-||sentry-prod.branch.io^$important
 ||*-dnsotls-ds.metric.gstatic.com^$important
 @@||*-sign*.tiktokcdn.com^$important
 @@||*oec*.ibyteimg.com^$important
@@ -3538,10 +3395,6 @@
 ||officereaderpdfpptexcel.com^$important
 ! ===== 19. Cyber-Engineering System 5: CNAME Cloaking Roots & BytePlus VOD Safe Allow =====
 @@||byteplusvod.com^
-||omtrdc.net^$important
-||2o7.net^$important
-||demdex.net^$important
-||adobedtm.com^$important
 ||eulerian.net^$important
 ||at-o.net^$important
 ||dnsdelegation.io^$important
@@ -3558,3 +3411,119 @@
 ||apicmob.com^$important
 ||apicgate.com^$important
 ||ib.auappservice.com^$important
+! ===== 22. Dec 22 Balanced Immunity Shield: Thai Banking, myAIS, Critical App SDKs & User Custom DoT Freedom =====
+! --- myAIS, AIS & Thai Telcos / Retail Core (Overrides Thai Ads Filter / 3rd-party FP) ---
+@@||ais.co.th^$important
+@@||ais.th^$important
+@@||sbn.co.th^$important
+@@||aiscloud.com^$important
+@@||aisbusiness.com^$important
+@@||gosoft.co.th^$important
+@@||allmember.7eleven.co.th^$important
+! --- Thai Banking & Payment Rails Gap Closure ($important) ---
+@@||infinitaskt.com^$important
+@@||kbank.co.th^$important
+@@||kplus.kasikornbank.com^$important
+@@||cimbclicks.in.th^$important
+@@||promptpay.in.th^$important
+@@||thaigov.go.th^$important
+@@||mymo.gsb.or.th^$important
+@@||thaid.dopa.go.th^$important
+@@||paotang.krungthai.com^$important
+@@||citibank.co.th^$important
+! --- PDPA Consent & Adobe Experience/Launch (Critical for myAIS, SCB, KBank, Krungsri) ---
+@@||onetrust.com^$important
+@@||onetrust.io^$important
+@@||cookielaw.org^$important
+@@||adobedtm.com^$important
+@@||adobedc.net^$important
+@@||omtrdc.net^$important
+@@||demdex.net^$important
+@@||2o7.net^$important
+! --- Firebase, Crashlytics & Google Core App SDKs ---
+@@||app-measurement.com^$important
+@@||crashlytics.com^$important
+@@||crashlyticsreports-pa.googleapis.com^$important
+@@||firebaselogging.googleapis.com^$important
+@@||firebaselogging-pa.googleapis.com^$important
+@@||firebaseinappmessaging.googleapis.com^$important
+@@||firebaseremoteconfigrealtime.googleapis.com^$important
+@@||firebaseio.com^$important
+@@||firebasedatabase.app^$important
+@@||firebaseapp.com^$important
+@@||pubsub.googleapis.com^$important
+! --- App Init, Deep-Link, Attribution, Crash/APM, Feature Flags & Push SDKs ---
+@@||appsflyer.com^$important
+@@||appsflyersdk.com^$important
+@@||onelink.me^$important
+@@||adjust.com^$important
+@@||adjust.io^$important
+@@||adjust.net.in^$important
+@@||adjust.world^$important
+@@||branch.io^$important
+@@||app.link^$important
+@@||sentry.io^$important
+@@||datadoghq.com^$important
+@@||bugsnag.com^$important
+@@||instabug.com^$important
+@@||launchdarkly.com^$important
+@@||clevertap.com^$important
+@@||clevertap-prod.com^$important
+@@||moengage.com^$important
+@@||useinsider.com^$important
+@@||onesignal.com^$important
+@@||braze.com^$important
+@@||braze.eu^$important
+@@||sendbird.com^$important
+! --- Anti-Fraud, Captcha & OS Device Security Attestation (Checked by Thai Banks) ---
+@@||fengkongcloud.com^$important
+@@||hcaptcha.com^$important
+@@||challenges.cloudflare.com^$important
+@@||a.nel.cloudflare.com^$important
+@@||samsungconsent.com^$important
+@@||pushmessage.samsung.com^$important
+@@||ureca.samsungapps.com^$important
+@@||poll.gras.samsungdm.com^$important
+@@||auth-engine.sec.intl.miui.com^$important
+@@||virus-engine.sec.intl.miui.com^$important
+@@||api.miui.security.xiaomi.com^$important
+@@||api.device.xiaomi.net^$important
+@@||resolver.msg.global.xiaomi.net^$important
+@@||app.chat.global.xiaomi.net^$important
+! --- User Custom Private DNS (DoT/DoH) & iCloud Private Relay Freedom ---
+@@||dns.google^$important
+@@||dns.google.com^$important
+@@||dns64.dns.google^$important
+@@||one.one.one.one^$important
+@@||cloudflare-dns.com^$important
+@@||dns.adguard.com^$important
+@@||dns.adguard-dns.com^$important
+@@||family.adguard-dns.com^$important
+@@||unfiltered.adguard-dns.com^$important
+@@||dns.nextdns.io^$important
+@@||dns.quad9.net^$important
+@@||dns9.quad9.net^$important
+@@||dns10.quad9.net^$important
+@@||dns11.quad9.net^$important
+@@||dns.controld.com^$important
+@@||freedns.controld.com^$important
+@@||doh.cleanbrowsing.org^$important
+@@||cleanbrowsing.org^$important
+@@||dns.mullvad.net^$important
+@@||doh.mullvad.net^$important
+@@||adblock.dns.mullvad.net^$important
+@@||base.dns.mullvad.net^$important
+@@||dnsforge.de^$important
+@@||dns.opendns.com^$important
+@@||doh.opendns.com^$important
+@@||dns.switch.ch^$important
+@@||doh.dns.sb^$important
+@@||dns.alidns.com^$important
+@@||doh.pub^$important
+@@||dns.rethinkdns.com^$important
+@@||dns0.eu^$important
+@@||doh.libredns.gr^$important
+@@||doh.tiar.app^$important
+@@||dot.tiar.app^$important
+@@||mask.icloud.com^$important
+@@||mask-h2.icloud.com^$important
