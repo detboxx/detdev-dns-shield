@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.22.7
-! Last modified: 2026-12-22 20:16 +07:00
+! Version: 2026.12.22.8
+! Last modified: 2026-12-22 20:26 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3538 (Block: 2536 | Allow: 1002)
+! Total Rules: 3536 (Block: 2533 | Allow: 1003)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -2060,8 +2060,6 @@
 ! ===== 13. Dec 20 17:45 Hourly Audit: Umlaut insightCore Background Telemetry Upload SDK =====
 ||c0nnectthed0ts.com^
 ! ===== 14. Dec 20 17:51 Fix: Block Melolo/TTAM Gecko Ad-Overlay Shell (Prevents Frozen Blank Ad Screen) =====
-||lf-main-gecko-source.tiktokcdn.com^$important,dnsrewrite=NXDOMAIN
-||lf*-gecko*.tiktokcdn.com^$important,dnsrewrite=NXDOMAIN
 ||sf*-gecko*.tiktokcdn.com^$important,dnsrewrite=NXDOMAIN
 ! ===== 15. Dec 20 PineDrama & ByteDance Hardcoded HTTPDNS IP + UG-Incentive Ad Shield =====
 ||34.102.215.99^$important
@@ -2100,7 +2098,6 @@
 ||*dramabox*ad*^$important
 ||*dramabox*track*^$important
 ||*dsp-api.moloco.com^$important
-||*gecko-source*.tiktokcdn.com^$important,dnsrewrite=NXDOMAIN
 ||*goodshort*ad*^$important
 ||*goodshort*track*^$important
 ||*inmobicdn.net^$important
@@ -3591,3 +3588,5 @@
 ||sf*-gecko*.ibyteimg.com^$important,dnsrewrite=NXDOMAIN
 ||urioy.com^$important
 ||api.urioy.com^$important
+! ===== 27. Dec 22 20:26 Melolo Anti-Freeze Close/Error-Handler UI Unblock (Keeps v16m-default Ad Video NXDOMAIN) =====
+@@||lf-main-gecko-source.tiktokcdn.com^$important
