@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.22.8
-! Last modified: 2026-12-22 20:26 +07:00
+! Version: 2026.12.22.9
+! Last modified: 2026-12-22 20:43 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3536 (Block: 2533 | Allow: 1003)
+! Total Rules: 3534 (Block: 2530 | Allow: 1004)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -94,9 +94,6 @@
 ||*-ttam-*.tiktokcdn.com^$important
 ||*-ttam-*.tiktokcdn-us.com^$important
 ||*-ttam-*.ibytedtos.com^$important
-||v*-default.tiktokcdn.com^$important,dnsrewrite=NXDOMAIN
-||v*-default.tiktokcdn-us.com^$important,dnsrewrite=NXDOMAIN
-||v*-default.tiktokcdn-eu.com^$important,dnsrewrite=NXDOMAIN
 ||sf16-sg.tiktokcdn.com^$important
 ||sf16-va.tiktokcdn.com^$important
 ||sf19-sg.tiktokcdn.com^$important
@@ -3590,3 +3587,5 @@
 ||api.urioy.com^$important
 ! ===== 27. Dec 22 20:26 Melolo Anti-Freeze Close/Error-Handler UI Unblock (Keeps v16m-default Ad Video NXDOMAIN) =====
 @@||lf-main-gecko-source.tiktokcdn.com^$important
+! ===== 28. Dec 22 20:43 Melolo Zero-Freeze Unblock (Unblocks rare 10% House-Ad video v16m-default to prevent permanent spinner + allow VPN forensic capture) =====
+@@||v16m-default.tiktokcdn.com^$important
