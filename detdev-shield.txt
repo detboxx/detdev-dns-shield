@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.22.3
+! Version: 2026.12.22.4
 ! Last modified: 2026-12-22 18:56 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3485 (Block: 2555 | Allow: 930)
+! Total Rules: 3487 (Block: 2552 | Allow: 935)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -401,7 +401,6 @@
 ||api.muc.intl.miui.com^
 ||api.pubnative.net^
 ||api.runestone.samsung.com^
-||api.segment.io^
 ||api.setting.intl.miui.com^
 ||api.sms.intl.miui.com^
 ||api.toponad.com^
@@ -2209,7 +2208,6 @@
 ||*volcead*^$important
 ||2mdn.net^$important
 ||33across.com^$important
-||6570ec4c00-mfaf-events.adldigitalservice.com^$important
 ||69858ad3df1b506e612541f515898dcaa5ca722b.csftr.com^$important
 ||73vf1.da7akni.net^$important
 ||a.applovin.com^$important
@@ -2345,7 +2343,6 @@
 ||api-log.ttmd.video^$important
 ||api-va.tmtreader.com^$important
 ||api.ad.intl.xiaomi.com^$important
-||api.adldigitalservice.com^$important
 ||api.datemyage.com^$important
 ||api.eventbus.me^$important
 ||api.pubnative.net^$important
@@ -3418,6 +3415,11 @@
 @@||sbn.co.th^$important
 @@||aiscloud.com^$important
 @@||aisbusiness.com^$important
+@@||adldigitalservice.com^$important
+@@||aisipcarrier.com^$important
+@@||gomo.th^$important
+@@||segment.com^$important
+@@||segment.io^$important
 @@||gosoft.co.th^$important
 @@||allmember.7eleven.co.th^$important
 ! --- Thai Banking & Payment Rails Gap Closure ($important) ---
