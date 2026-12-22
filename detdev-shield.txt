@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.22.4
-! Last modified: 2026-12-22 18:56 +07:00
+! Version: 2026.12.22.5
+! Last modified: 2026-12-22 19:15 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3487 (Block: 2552 | Allow: 935)
+! Total Rules: 3525 (Block: 2523 | Allow: 1002)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -81,14 +81,10 @@
 ||crowd-umlaut.com^
 ||api.rb.sbixby.com^
 ||mon*-*.tiktokv.com^
-||tracking.shopee.co.th^
-||log-collector.shopee.co.th^
-||live-apm.shopee.co.th^
 ||zefrdata.com^
 ||rlcdn.com^
 ||d26xw8rp6mlgfg.cloudfront.net^
 ||ad.line-scdn.net^
-||a.line.me^
 ||beacons*.gvt2.com^
 ||beacons*.gvt3.com^
 ||fundingchoicesmessages.google.com^
@@ -370,7 +366,6 @@
 ||api-id.theme.heytapmobi.com^
 ||api-id.theme.heytapmobile.com^
 ||api-in.cdo.heytapmobile.com^
-||api-js.mixpanel.com^
 ||api-log.pinedrama.com^
 ||api-rec.stellar.intl.miui.com^
 ||api-samsung.swypeconnect.com^
@@ -379,7 +374,6 @@
 ||api.ad.xiaomi.com^
 ||api.ads.xiaomi.com^
 ||api.adtiming.com^
-||api.amplitude.com^
 ||api.aurogon.intl.miui.com^
 ||api.bbs.miui.com^
 ||api.browser.intl.miui.com^
@@ -397,7 +391,6 @@
 ||api.jr.mi.com^
 ||api.launcher.intl.miui.com^
 ||api.mintbrs.intl.miui.com^
-||api.mixpanel.com^
 ||api.muc.intl.miui.com^
 ||api.pubnative.net^
 ||api.runestone.samsung.com^
@@ -408,7 +401,6 @@
 ||api.ydmob.com^
 ||api16-access-ttp.tiktokpangle.us^
 ||api16-dual-event-sg2.pangle.io^
-||api2.amplitude.com^
 ||apisnd.heytapmobi.com^
 ||apmplus.volces.com^
 ||app.migc.xiaomi.com^
@@ -842,7 +834,6 @@
 ||extranet.c4.miui-l7-feedback.q2fo3bs76f.elb.xiaomi.com^
 ||extranet.eu-east-1.miui-l7-feedback.c7qiwffdmn.elb.xiaomi.com^
 ||extranet.eu-east-1.miui-l7-feedback.fvlyh0lisv.elb.xiaomi.com^
-||fast.samsungsingapore.demdex.net^
 ||featureinfo-service-sg.allawnos.com^
 ||feed32-normal-sg.capcutapi.com^
 ||feedback.miui.com^
@@ -863,7 +854,6 @@
 ||gamebox.sec.intl.miui.com^
 ||gclub*.com^
 ||geofence.sys.miui.com^
-||gfts.samsungcloud.com^
 ||global-ad-extranet-pri-azams.alb.xiaomi.com^
 ||global-ad-extranet-pri-azpn.alb.xiaomi.com^
 ||global-ad-intl-pri-alisgp.alb.xiaomi.com^
@@ -957,7 +947,6 @@
 ||id-analyzer-appstore.vivoglobal.com^
 ||id-third-appstore.vivoglobal.com^
 ||idm.iot.mi.com^
-||idmb.app.chat.global.xiaomi.net^
 ||iflow-in.browser.heytapmobile.com^
 ||iflow-sg.browser.heytapmobile.com^
 ||iflow-th.browser.heytapmobile.com^
@@ -1365,71 +1354,24 @@
 ||sa.api.intl.miui.com^
 ||sagaming*.com^
 ||samsung-akcja.e-kei.pl^
-||samsung-benelux.demdex.net^
 ||samsung-cloudsolution.com^
-||samsung-com.112.2o7.net^
-||samsung-france.demdex.net^
-||samsung-germany.demdex.net^
-||samsung-italy.demdex.net^
-||samsung-mena.demdex.net^
-||samsung-nordics.demdex.net^
-||samsung-poland.demdex.net^
 ||samsung.appnext.com^
 ||samsung.attn.tv^
 ||samsung.bimtrackapp.co^
-||samsung.com.ssl.sc.omtrdc.net^
-||samsung.demdex.net^
 ||samsung.ecorebates.com^
 ||samsung.telemetry.eyeo.com^
 ||samsungacr.com^
 ||samsungadhub.com^
 ||samsungads.adsmeasurement.com^
 ||samsungads.com^
-||samsungafrica.demdex.net^
-||samsungafrica.tt.omtrdc.net^
 ||samsungallstore.com^
-||samsungau.demdex.net^
-||samsungbenelux.tt.omtrdc.net^
-||samsungbrazil.demdex.net^
-||samsungcanada.demdex.net^
-||samsungcanada.tt.omtrdc.net^
-||samsungcard.data.adobedc.net^
-||samsungcard.demdex.net^
-||samsungcard.sc.omtrdc.net^
-||samsungchina.tt.omtrdc.net^
-||samsungcis.demdex.net^
-||samsungcis.tt.omtrdc.net^
-||samsungelectronicsamericainc.demdex.net^
-||samsungeu.demdex.net^
-||samsungeucdm.demdex.net^
-||samsungeucdm.tt.omtrdc.net^
-||samsungeverland.demdex.net^
-||samsunghq.demdex.net^
-||samsungindiaelectronics.demdex.net^
-||samsungindonesia.demdex.net^
-||samsungjapan.demdex.net^
-||samsungkorea.tt.omtrdc.net^
-||samsunglatam.demdex.net^
-||samsunglatam.tt.omtrdc.net^
-||samsunglevant.demdex.net^
-||samsunglife.demdex.net^
-||samsungmena.tt.omtrdc.net^
-||samsungnorthamerica.sc.omtrdc.net^
 ||samsungott.sora.yoyi.com.cn^
 ||samsungr.com^
 ||samsungrm.com^
 ||samsungrum.beusable.net^
 ||samsungscript.beusable.net^
-||samsungseao.demdex.net^
-||samsungseao.tt.omtrdc.net^
-||samsungsec.demdex.net^
-||samsungspain.demdex.net^
-||samsungthailand.demdex.net^
-||samsungturkey.demdex.net^
-||samsungturkey.tt.omtrdc.net^
 ||samsungtv-d.openx.net^
 ||samsungtvads.com^
-||samsungus.tt.omtrdc.net^
 ||sau-server-eu.allawnos.com^
 ||sau-server-in.allawnos.com^
 ||sau-server-sg.allawnos.com^
@@ -1543,7 +1485,6 @@
 ||telemetry.microsoft.com^
 ||test.samsungrm.net^
 ||testit.miui.com^
-||theme.intl.miui.com^
 ||time.video.ptqy.gitv.tv^
 ||tj1-new.scf.pt.xiaomi.com^
 ||tj1.master.pt.xiaomi.com^
@@ -1778,8 +1719,6 @@
 ||log*.byteoversea.com^
 ||rtlog*.tiktokv.com^
 ||tnc*-*.byteoversea.com^
-||patronus.idata.shopeemobile.com^
-||ubt.tracking.shopee.co.th^
 ! ===== PineDrama, Melolo, BigoAds Cloaked & Mobile SDK Update (2026-12-19) =====
 ||bit-cloud.com^
 ||gov-static.tech^
@@ -1813,8 +1752,6 @@
 ||ingest.appcenter.ms^
 ||events-dra.op.dbankcloud.com^
 ||events.my-imcloud.com^
-||api.oaistatsig.com^
-||data-rep.livetech.shopee.co.th^
 ||*cupid*.iq.com^
 ||mail-ads.google.com^
 ||ohttp.ads.brave.com^
@@ -1859,11 +1796,9 @@
 @@||data6.video.iqiyi.com^
 @@||cache.video.iqiyi.com^
 ! ===== 15. Latest VPN Log 18:51 Surgical Blocks (v2026.12.19.3) =====
-||uts-front.line-apps.com^
 ||api.nextgen.verve.net^
 ! ===== 16. Overnight 5-Node Audit Polish (v2026.12.20.1) =====
 ||sdk.crowd-umlaut.com^
-||report.chatbot.shopee.sg^
 ||*-dnsotls-ds.metric.gstatic.com^
 ! --- Chrome / Android WebView / Play Store Download Redirectors ---
 @@||edgedl.me.gvt1.com^
@@ -2040,19 +1975,10 @@
 @@||truevisions.co.th^$important
 @@||aisplay.ais.co.th^$important
 @@||myais.ais.co.th^$important
-@@||viu.com^$important
-@@||wetv.vip^$important
-@@||iq.com^$important
-@@||iqiyi.com^$important
-@@||monomax.me^$important
 @@||hotstar.com^$important
 @@||disneyplus.com^$important
 @@||primevideo.com^$important
 @@||max.com^$important
-@@||bilibili.tv^$important
-@@||ch3plus.com^$important
-@@||oned.net^$important
-@@||bugaboo.tv^$important
 @@||thaipbs.or.th^$important
 @@||twitch.tv^$important
 @@||ttvnw.net^$important
@@ -2082,7 +2008,6 @@
 @@||kerryexpress.com^$important
 @@||jtexpress.co.th^$important
 @@||spx.co.th^$important
-@@||x.com^$important
 @@||api.x.com^$important
 @@||pbs.twimg.com^$important
 @@||video.twimg.com^$important
@@ -2148,7 +2073,6 @@
 ||p19-ad*.tiktokcdn.com^$important
 @@||p19-common-sign.tiktokcdn.com^$important
 ! ===== 17. Dec 20 Phase-1 Unified Single-Source-of-Truth Migration (Curated Drama/App Blocks & Thai Allows) =====
-||tracking.shopee.co.th^$important
 ||*.pangolin-sdk*.com^$important
 ||*ad*.crazymaplestudios.com^$important
 ||*ad*.dramabox.com^$important
@@ -2211,7 +2135,6 @@
 ||69858ad3df1b506e612541f515898dcaa5ca722b.csftr.com^$important
 ||73vf1.da7akni.net^$important
 ||a.applovin.com^$important
-||a.line.me^$important
 ||a8.net^$important
 ||abt-online.netease.im^$important
 ||abtest.omiapp.me^$important
@@ -2259,8 +2182,6 @@
 ||ad.wetv.vip^$important
 ||ad.xiaomi.com^$important
 ||ad.zijieapi.com^$important
-||adashx.m.lazada.co.th^$important
-||adashx.ut.lazada.com^$important
 ||adasiagroup.com^$important
 ||adbrix.io^$important
 ||adcolony.com^$important
@@ -2296,7 +2217,6 @@
 ||ads.mydramawave.com^$important
 ||ads.oned.net^$important
 ||ads.pinedrama.com^$important
-||ads.shopee.co.th^$important
 ||ads.tiktok.com^$important
 ||ads.tmdak.top^$important
 ||ads.trueid.net^$important
@@ -2322,7 +2242,6 @@
 ||an.facebook.com^$important
 ||an.yandex.ru^$important
 ||analytics*.tiktok.com^$important
-||analytics-conomi.line.me^$important
 ||analytics-ios.rayjump.com^$important
 ||analytics.facebook.com^$important
 ||analytics.pangle-ads.com^$important
@@ -2394,7 +2313,6 @@
 ||cauly.co.kr^$important
 ||cauly.net^$important
 ||cbsipv4.shuzilm.cn^$important
-||ccms.shopee.io^$important
 ||cdmmc.org^$important
 ||cdn-adn-https.rayjump.com^$important
 ||cdn-exp-sg-recommend.pt.xiaomi.com^$important
@@ -2422,8 +2340,6 @@
 ||contentfiltering.truecybersecure.com^$important
 ||criteo.com^$important
 ||criteo.net^$important
-||crs-event.line.me^$important
-||crs-hometab-event.line.me^$important
 ||csjplatform.com^$important
 ||ctobsnssdk.com^$important
 ||cupid.iq.com^$important
@@ -2437,7 +2353,6 @@
 ||data.mistat.intl.xiaomi.com^$important
 ||data.veeka.chat^$important
 ||deepleaper.com^$important
-||dem.shopee.com^$important
 ||detaillog-global-dual.coolccloud.com^$important
 ||detect-statistic.live.126.net^$important
 ||display.ad.daum.net^$important
@@ -2447,7 +2362,6 @@
 ||doh.iq.com^$important
 ||doubleclick.net^$important
 ||doubleverify.com^$important
-||dramawave.onelink.me^$important
 ||dramawavead.com^$important
 ||dsp-api.moloco.com^$important
 ||dv.tech^$important
@@ -2543,25 +2457,19 @@
 ||kwad.com^$important
 ||kwai-ads.com^$important
 ||kwai-pro.com^$important
-||lan.line.me^$important
 ||latestgrowing.com^$important
-||lcp-logs.line.me^$important
 ||lf-static.tiktokpangle-cdn-us.com^$important
 ||lf16-ad*.tiktokcdn.com^$important
 ||lf16-co.g-p-static.com^$important
 ||liftoff.io^$important
 ||line-ads.com^$important
-||linecrs.line-scdn.net^$important
 ||link-ga-sg.yunxinfw.com^$important
-||live-apm.shopee.co.th^$important
 ||live.kachi.chat^$important
 ||live.livo.chat^$important
 ||lives.l.ott.video.qq.com^$important
 ||log*.tiktokv.com^$important
 ||log-boot*.tiktokv.com^$important
 ||log-boot.tiktokv.com^$important
-||log-collector.shopee.co.th^$important
-||log-music-data.line-apps.com^$important
 ||log.byteoversea.com^$important
 ||log.dramaboxdb.com^$important
 ||log.pinedrama.com^$important
@@ -2582,7 +2490,6 @@
 ||mcs-va.tiktokv.com^$important
 ||mcs.byteoversea.com^$important
 ||mcs.tiktok.com^$important
-||melolodrama.onelink.me^$important
 ||message.kachi.chat^$important
 ||message.livo.chat^$important
 ||meta.edge-retina.net^$important
@@ -2594,8 +2501,6 @@
 ||migoo.ai^$important
 ||mintegral.com^$important
 ||mintegral.net^$important
-||mmp.shopee.*^$important
-||mmp.shopee.co.th^$important
 ||mobile.events.data.microsoft.com^$important
 ||mobile.shuzilm.cn^$important
 ||mobileadexchange.net^$important
@@ -2642,7 +2547,6 @@
 ||p3-ad*.tiktokcdn.com^$important
 ||p9d7yl57za5z.cloud.run^$important
 ||pagead2.googlesyndication.com^$important
-||pagepoker.line-scdn.net^$important
 ||pah3eeraephe0jae.com^$important
 ||pangle-ad.com^$important
 ||pangle-ads.com^$important
@@ -2659,7 +2563,6 @@
 ||pangolin-sdk.com^$important
 ||partner.googleadservices.com^$important
 ||patience.chefdice.xyz^$important
-||patronus.idata.shopeemobile.com^$important
 ||payment.kachi.chat^$important
 ||pdn.applovin.com^$important
 ||perf*.like-video.com^$important
@@ -2723,7 +2626,6 @@
 ||s0.2mdn.net^$important
 ||s1.2mdn.net^$important
 ||samsungads.com^$important
-||sch.line.me^$important
 ||schedule.cloud-rtc.net^$important
 ||schedule.rtc-web.com^$important
 ||scupio.com^$important
@@ -2731,7 +2633,6 @@
 ||sdkopmetrics-us.dsp-api.moloco.com^$important
 ||securepubads.g.doubleclick.net^$important
 ||send.microad.jp^$important
-||sentry-prem.line-apps.com^$important
 ||setting.bigo.sg^$important
 ||setting.mintegral.net^$important
 ||setting.rayjump.com^$important
@@ -2750,7 +2651,6 @@
 ||smaato.net^$important
 ||smetrics.samsung.com^$important
 ||sms24.me^$important
-||snssdk1180.onelink.me^$important
 ||spad.i-mobile.co.jp^$important
 ||spdeliver.i-mobile.co.jp^$important
 ||splash*.tiktokcdn.com^$important
@@ -2807,25 +2707,19 @@
 ||toponadss.com^$important
 ||tpadx.com^$important
 ||tr.facebook.com^$important
-||tr.line.me^$important
 ||trace.mydramawave.com^$important
-||track.lazada.co.th^$important
 ||track.pinedrama.com^$important
 ||track.rayjump.com^$important
 ||track.tmdak.top^$important
 ||track.ttmd.video^$important
 ||tracker.iq.com^$important
-||tracker.shopee.co.th^$important
 ||tracking*.bigo.sg^$important
 ||tracking.intl.miui.com^$important
-||tracking.shopeemobile.com^$important
 ||tradplus.com^$important
 ||tradplusad.com^$important
 ||trafficjunky.net^$important
 ||tros.toponad.com^$important
-||ts.line-apps.com^$important
 ||tt-bcapi.hb6125.com^$important
-||ubt.tracking.shopee.co.th^$important
 ||udrtld.net^$important
 ||ukyuh.tech^$important
 ||ul.sdk.crowd-umlaut.com^$important
@@ -2854,7 +2748,6 @@
 ||ws.gmcc168.com^$important
 ||wslog-global-dual.coolccloud.com^$important
 ||www.datadataxyz.com^$important
-||www.google-analytics.com^$important
 ||www.googleadservices.com^$important
 ||www.googletagservices.com^$important
 ||xiyuudi.com^$important
@@ -2891,8 +2784,6 @@
 ||adx-dra.op.dbankcloud.com^$important
 ||events-dra.op.dbankcloud.com^$important
 ||events.my-imcloud.com^$important
-||api.oaistatsig.com^$important
-||data-rep.livetech.shopee.co.th^$important
 ||*cupid*.iq.com^$important
 ||ibd-as-api.iq.com^$important
 ||mail-ads.google.com^$important
@@ -2934,14 +2825,12 @@
 ||analytics.x.com^$important
 ||ads-dai.trueid.net^$important
 ||imp-dai.trueid.net^$important
-||uts-front.line-apps.com^$important
 ||sf16-teko.tiktokcdn.com^$important
 ||sf16-teko2.tiktokcdn.com^$important
 ||sf-teko-source.tiktokcdn.com^$important
 ||api.nextgen.verve.net^$important
 ||aaasdk.dmpcdn.com^$important
 ||sdk.crowd-umlaut.com^$important
-||report.chatbot.shopee.sg^$important
 ||*-dnsotls-ds.metric.gstatic.com^$important
 @@||*-sign*.tiktokcdn.com^$important
 @@||*oec*.ibyteimg.com^$important
@@ -3278,10 +3167,8 @@
 @@||bamgrid.com^
 @@||beetalkmobile.com^
 @@||bilivideo.com^
-@@||bugaboo.tv^
 @@||cdn.trueid.net^
 @@||cds-ap-web*.agora.io^
-@@||ch3plus.com^
 @@||ch7.com^
 @@||clientservices.googleapis.com^
 @@||cloud-rtc.net^
@@ -3320,7 +3207,6 @@
 @@||messenger.com^
 @@||minecraft.net^
 @@||mojang.com^
-@@||monomax.me^
 @@||mzstatic.com^
 @@||netease.im^
 @@||nflxext.com^
@@ -3328,7 +3214,6 @@
 @@||nintendo.net^
 @@||oisd.nl^
 @@||one31.net^
-@@||oned.net^
 @@||openim.litatom.com^
 @@||oppo.com^
 @@||origin.com^
@@ -3381,7 +3266,6 @@
 @@||video.ch3plus.com^
 @@||video.monomax.me^
 @@||video.oned.net^
-@@||wetv.vip^
 @@||wide-youtube.l.google.com^
 @@||windowsupdate.com^
 @@||workpointtv.com^
@@ -3534,3 +3418,162 @@
 @@||dot.tiar.app^$important
 @@||mask.icloud.com^$important
 @@||mask-h2.icloud.com^$important
+! ===== 23. Dec 22 Thai Everyday Apps Zero-Breakage + All-Series & Short-Drama Max Ad-Block =====
+! --- Thai Everyday Apps Ultra-Smooth Whitelist ($important) ---
+@@||shopee.co.th^$important
+@@||shopee.com^$important
+@@||shopee.io^$important
+@@||shopeemobile.com^$important
+@@||shopee.sg^$important
+@@||shope.ee^$important
+@@||lazada.co.th^$important
+@@||lazada.com^$important
+@@||lazada.sg^$important
+@@||lzd.co^$important
+@@||line-apps.com^$important
+@@||linecorp.com^$important
+@@||line-cdn.net^$important
+@@||lin.ee^$important
+@@||pay.line.me^$important
+@@||lan.line.me^$important
+@@||sch.line.me^$important
+@@||a.line.me^$important
+@@||grab.com^$important
+@@||linemanwongnai.com^$important
+@@||czp.dga.or.th^$important
+@@||allonline.7eleven.co.th^$important
+@@||makroclick.com^$important
+@@||www.google-analytics.com^$important
+@@||mixpanel.com^$important
+@@||amplitude.com^$important
+@@||statsigapi.net^$important
+@@||oaistatsig.com^$important
+! --- Surgical Non-Ad Playback/API Allows for Series Apps & X (Exact Apex + Playback Only; Ad Subdomains STAY BLOCKED!) ---
+@@|x.com^$important
+@@||www.x.com^$important
+@@|iq.com^$important
+@@||www.iq.com^$important
+@@||m.iq.com^$important
+@@||api.iq.com^$important
+@@||cache.video.iqiyi.com^$important
+@@||data.video.iqiyi.com^$important
+@@||data6.video.iqiyi.com^$important
+@@||meta.video.iqiyi.com^$important
+@@|iqiyi.com^$important
+@@||www.iqiyi.com^$important
+@@||api.iqiyi.com^$important
+@@|wetv.vip^$important
+@@||www.wetv.vip^$important
+@@||m.wetv.vip^$important
+@@||api.wetv.vip^$important
+@@||play.wetv.vip^$important
+@@||access.video.qq.com^$important
+@@|viu.com^$important
+@@||www.viu.com^$important
+@@||m.viu.com^$important
+@@||api.viu.com^$important
+@@||ott.viu.com^$important
+@@||playback.viu.com^$important
+@@||um.viuapi.io^$important
+@@|bilibili.tv^$important
+@@||www.bilibili.tv^$important
+@@||api.bilibili.tv^$important
+@@||play.bilibili.tv^$important
+@@||bilivideo.com^$important
+@@|ch3plus.com^$important
+@@||www.ch3plus.com^$important
+@@||api.ch3plus.com^$important
+@@||video.ch3plus.com^$important
+@@|oned.net^$important
+@@||www.oned.net^$important
+@@||api.oned.net^$important
+@@||video.oned.net^$important
+@@|bugaboo.tv^$important
+@@||www.bugaboo.tv^$important
+@@||api.bugaboo.tv^$important
+@@||video.bugaboo.tv^$important
+@@|monomax.me^$important
+@@||www.monomax.me^$important
+@@||api.monomax.me^$important
+@@||video.monomax.me^$important
+@@|viki.com^$important
+@@||www.viki.com^$important
+@@||api.viki.io^$important
+@@|youku.com^$important
+@@||www.youku.com^$important
+@@|mgtv.com^$important
+@@||www.mgtv.com^$important
+! --- All-Series & Short-Drama Rewarded-Video Ad Mediation & In-App Ad Servers ($important) ---
+||startappexchange.com^$important
+||tapjoyads.com^$important
+||digitalturbine.com^$important
+||hyprmx.com^$important
+||ogury.com^$important
+||ogury.co^$important
+! --- Short-Drama & Asian/Thai Series App Ad Subdomains (25+ Apps Covered) ---
+||ad.dramabox.com^$important
+||ads.dramabox.com^$important
+||ad.dramaboxdb.com^$important
+||ads.dramaboxdb.com^$important
+||ad.reelshort.com^$important
+||ads.reelshort.com^$important
+||ad.shortmax.tv^$important
+||ads.shortmax.tv^$important
+||ad.shorttv.live^$important
+||ads.shorttv.live^$important
+||ad.goodshort.com^$important
+||ads.goodshort.com^$important
+||ad.flextv.cc^$important
+||ads.flextv.cc^$important
+||log.flextv.cc^$important
+||ad.flextv.tv^$important
+||ads.flextv.tv^$important
+||ad.moboreels.com^$important
+||ads.moboreels.com^$important
+||ad.netshort.com^$important
+||ads.netshort.com^$important
+||ad.flickreels.com^$important
+||ads.flickreels.com^$important
+||log.flickreels.com^$important
+||ad.kalostv.com^$important
+||ads.kalostv.com^$important
+||ad.dramawave.com^$important
+||ads.dramawave.com^$important
+||ad.serealplus.com^$important
+||ads.serealplus.com^$important
+||ad.stardusttv.net^$important
+||ads.stardusttv.net^$important
+||ad.vigloo.com^$important
+||ads.vigloo.com^$important
+||ad.dreameshort.com^$important
+||ads.dreameshort.com^$important
+||ad.meloshort.com^$important
+||ads.meloshort.com^$important
+||ad.storyshort.tv^$important
+||ads.storyshort.tv^$important
+||ad.rapidtv.app^$important
+||ads.rapidtv.app^$important
+||ad.snackshort.com^$important
+||ads.snackshort.com^$important
+||ad.topshort.tv^$important
+||ads.topshort.tv^$important
+||ad.freereels.com^$important
+||ads.freereels.com^$important
+||ad.mydrama.com^$important
+||ads.mydrama.com^$important
+||ad.shortwave.tv^$important
+||ads.shortwave.tv^$important
+||ad.bitedrama.com^$important
+||ads.bitedrama.com^$important
+||ad.viki.com^$important
+||ads.viki.com^$important
+||ad.kocowa.com^$important
+||ads.kocowa.com^$important
+||ad.crunchyroll.com^$important
+||ads.crunchyroll.com^$important
+||ad.youku.com^$important
+||ads.youku.com^$important
+||atm.youku.com^$important
+||ad.mgtv.com^$important
+||ads.mgtv.com^$important
+||v2.log.mgtv.com^$important
