@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.22.5
-! Last modified: 2026-12-22 19:15 +07:00
+! Version: 2026.12.22.6
+! Last modified: 2026-12-22 20:00 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3525 (Block: 2523 | Allow: 1002)
+! Total Rules: 3538 (Block: 2536 | Allow: 1002)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -2260,7 +2260,6 @@
 ||api-ad.ttmd.video^$important
 ||api-log.pinedrama.com^$important
 ||api-log.ttmd.video^$important
-||api-va.tmtreader.com^$important
 ||api.ad.intl.xiaomi.com^$important
 ||api.datemyage.com^$important
 ||api.eventbus.me^$important
@@ -2268,9 +2267,6 @@
 ||api.somatch.media^$important
 ||api.tradplusad.com^$important
 ||api.yolesdk.com^$important
-||api22-normal-mya.tmtreader.com^$important
-||api22-normal-quic-alisg.tmtreader.com^$important
-||api22-normal-quic-useast1a.tmtreader.com^$important
 ||apmplus.volces.com^$important
 ||app-measurement.tiktok.com^$important
 ||appier.com^$important
@@ -2539,11 +2535,6 @@
 ||outbrain.com^$important
 ||ozone2.javmemory.com^$important
 ||p*-ad*.byteoversea.com^$important
-||p16-novel-sign-sg.fizzopic.org^$important
-||p16-novel-sign-sg.tmtreader.com^$important
-||p16-novel-sign.fizzopic.org^$important
-||p19-novel-sign-sg.fizzopic.org^$important
-||p19-novel-sign-sg.tmtreader.com^$important
 ||p3-ad*.tiktokcdn.com^$important
 ||p9d7yl57za5z.cloud.run^$important
 ||pagead2.googlesyndication.com^$important
@@ -3577,3 +3568,26 @@
 ||ad.mgtv.com^$important
 ||ads.mgtv.com^$important
 ||v2.log.mgtv.com^$important
+! ===== 26. Dec 22 20:00 Melolo Zero-Freeze Gecko Ad-Template Shield & Cloaked SDK Patch =====
+||gecko-sg.byteoversea.com^$important
+||gecko-va.byteoversea.com^$important
+||gecko-pangle-sg.byteoversea.com^$important
+||gecko-pangle-va.byteoversea.com^$important
+||gecko*.byteoversea.com^$important
+||gecko*.byteoversea.net^$important
+||gecko*.byteintl.com^$important
+||gecko*.byteintlapi.com^$important
+||gecko*.tmtreader.com^$important
+||gecko*.pangle.io^$important
+||gecko*.tiktokpangle.us^$important
+||bytegecko-i18n.com^$important
+||bytegecko.com^$important
+||lf*-gecko*.bytegecko-i18n.com^$important
+||lf*-gecko*.tiktokcdn-us.com^$important
+||sf*-gecko*.tiktokcdn-us.com^$important
+||lf*-gecko*.ibytedtos.com^$important
+||sf*-gecko*.ibytedtos.com^$important
+||lf*-gecko*.ibyteimg.com^$important
+||sf*-gecko*.ibyteimg.com^$important
+||urioy.com^$important
+||api.urioy.com^$important
