@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.22.6
-! Last modified: 2026-12-22 20:00 +07:00
+! Version: 2026.12.22.7
+! Last modified: 2026-12-22 20:16 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
@@ -94,9 +94,9 @@
 ||*-ttam-*.tiktokcdn.com^$important
 ||*-ttam-*.tiktokcdn-us.com^$important
 ||*-ttam-*.ibytedtos.com^$important
-||v*-default.tiktokcdn.com^$important
-||v*-default.tiktokcdn-us.com^$important
-||v*-default.tiktokcdn-eu.com^$important
+||v*-default.tiktokcdn.com^$important,dnsrewrite=NXDOMAIN
+||v*-default.tiktokcdn-us.com^$important,dnsrewrite=NXDOMAIN
+||v*-default.tiktokcdn-eu.com^$important,dnsrewrite=NXDOMAIN
 ||sf16-sg.tiktokcdn.com^$important
 ||sf16-va.tiktokcdn.com^$important
 ||sf19-sg.tiktokcdn.com^$important
@@ -2060,9 +2060,9 @@
 ! ===== 13. Dec 20 17:45 Hourly Audit: Umlaut insightCore Background Telemetry Upload SDK =====
 ||c0nnectthed0ts.com^
 ! ===== 14. Dec 20 17:51 Fix: Block Melolo/TTAM Gecko Ad-Overlay Shell (Prevents Frozen Blank Ad Screen) =====
-||lf-main-gecko-source.tiktokcdn.com^$important
-||lf*-gecko*.tiktokcdn.com^$important
-||sf*-gecko*.tiktokcdn.com^$important
+||lf-main-gecko-source.tiktokcdn.com^$important,dnsrewrite=NXDOMAIN
+||lf*-gecko*.tiktokcdn.com^$important,dnsrewrite=NXDOMAIN
+||sf*-gecko*.tiktokcdn.com^$important,dnsrewrite=NXDOMAIN
 ! ===== 15. Dec 20 PineDrama & ByteDance Hardcoded HTTPDNS IP + UG-Incentive Ad Shield =====
 ||34.102.215.99^$important
 ||34.95.98.176^$important
@@ -2100,7 +2100,7 @@
 ||*dramabox*ad*^$important
 ||*dramabox*track*^$important
 ||*dsp-api.moloco.com^$important
-||*gecko-source*.tiktokcdn.com^$important
+||*gecko-source*.tiktokcdn.com^$important,dnsrewrite=NXDOMAIN
 ||*goodshort*ad*^$important
 ||*goodshort*track*^$important
 ||*inmobicdn.net^$important
@@ -3569,25 +3569,25 @@
 ||ads.mgtv.com^$important
 ||v2.log.mgtv.com^$important
 ! ===== 26. Dec 22 20:00 Melolo Zero-Freeze Gecko Ad-Template Shield & Cloaked SDK Patch =====
-||gecko-sg.byteoversea.com^$important
-||gecko-va.byteoversea.com^$important
-||gecko-pangle-sg.byteoversea.com^$important
-||gecko-pangle-va.byteoversea.com^$important
-||gecko*.byteoversea.com^$important
-||gecko*.byteoversea.net^$important
-||gecko*.byteintl.com^$important
-||gecko*.byteintlapi.com^$important
-||gecko*.tmtreader.com^$important
-||gecko*.pangle.io^$important
-||gecko*.tiktokpangle.us^$important
-||bytegecko-i18n.com^$important
-||bytegecko.com^$important
-||lf*-gecko*.bytegecko-i18n.com^$important
-||lf*-gecko*.tiktokcdn-us.com^$important
-||sf*-gecko*.tiktokcdn-us.com^$important
-||lf*-gecko*.ibytedtos.com^$important
-||sf*-gecko*.ibytedtos.com^$important
-||lf*-gecko*.ibyteimg.com^$important
-||sf*-gecko*.ibyteimg.com^$important
+||gecko-sg.byteoversea.com^$important,dnsrewrite=NXDOMAIN
+||gecko-va.byteoversea.com^$important,dnsrewrite=NXDOMAIN
+||gecko-pangle-sg.byteoversea.com^$important,dnsrewrite=NXDOMAIN
+||gecko-pangle-va.byteoversea.com^$important,dnsrewrite=NXDOMAIN
+||gecko*.byteoversea.com^$important,dnsrewrite=NXDOMAIN
+||gecko*.byteoversea.net^$important,dnsrewrite=NXDOMAIN
+||gecko*.byteintl.com^$important,dnsrewrite=NXDOMAIN
+||gecko*.byteintlapi.com^$important,dnsrewrite=NXDOMAIN
+||gecko*.tmtreader.com^$important,dnsrewrite=NXDOMAIN
+||gecko*.pangle.io^$important,dnsrewrite=NXDOMAIN
+||gecko*.tiktokpangle.us^$important,dnsrewrite=NXDOMAIN
+||bytegecko-i18n.com^$important,dnsrewrite=NXDOMAIN
+||bytegecko.com^$important,dnsrewrite=NXDOMAIN
+||lf*-gecko*.bytegecko-i18n.com^$important,dnsrewrite=NXDOMAIN
+||lf*-gecko*.tiktokcdn-us.com^$important,dnsrewrite=NXDOMAIN
+||sf*-gecko*.tiktokcdn-us.com^$important,dnsrewrite=NXDOMAIN
+||lf*-gecko*.ibytedtos.com^$important,dnsrewrite=NXDOMAIN
+||sf*-gecko*.ibytedtos.com^$important,dnsrewrite=NXDOMAIN
+||lf*-gecko*.ibyteimg.com^$important,dnsrewrite=NXDOMAIN
+||sf*-gecko*.ibyteimg.com^$important,dnsrewrite=NXDOMAIN
 ||urioy.com^$important
 ||api.urioy.com^$important
