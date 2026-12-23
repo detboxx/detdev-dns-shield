@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.23.1
-! Last modified: 2026-12-23 09:33 +07:00
+! Version: 2026.12.23.2
+! Last modified: 2026-12-23 09:46 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3536 (Block: 2532 | Allow: 1004)
+! Total Rules: 3549 (Block: 2547 | Allow: 1002)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -118,7 +118,7 @@
 @@||v16-ttmd.tiktokv.com^
 @@||sf16-ttmd.tiktokcdn.com^
 @@||v16-webapp-prime.tiktok.com^
-@@||v16m-default.akamaized.net^
+! (v16m-default.akamaized.net redirected to DetDev VPS TLS-Fatal-Abort Ad Sinkhole below)
 ! ===== 4. Essential Thailand Banking, Government & Mobile App Whitelist =====
 @@||*.push.heytapmobi.com^
 @@||*.push.heytapmobile.com^
@@ -3587,8 +3587,23 @@
 ||api.urioy.com^$important
 ! ===== 27. Dec 22 20:26 Melolo Anti-Freeze Close/Error-Handler UI Unblock (Keeps v16m-default Ad Video NXDOMAIN) =====
 @@||lf-main-gecko-source.tiktokcdn.com^$important
-! ===== 28. Dec 22 20:43 Melolo Zero-Freeze Unblock (Unblocks rare 10% House-Ad video v16m-default to prevent permanent spinner + allow VPN forensic capture) =====
-@@||v16m-default.tiktokcdn.com^$important
+! ===== 28. Dec 23 09:46 DetDev VPS TLS-Fatal-Abort Ad Sinkhole (Works on Pure DNS IP & DoT dot.ws.in.th — Zero Phone Apps!) =====
+! Redirects Pangle/Melolo video-ad CDN (v16m-default) to VPS TLS-Fatal-Abort Sinkhole (140.245.54.20:443 -> SSLPeerUnverifiedException / HTTP 204 in <40ms, avoiding 0.0.0.0/NXDOMAIN network-retry spinner!)
+||v16m-default.tiktokcdn.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||v16m-default.tiktokcdn.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||v16m-default.tiktokcdn.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||v16m-default.akamaized.net^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||v16m-default.akamaized.net^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||v16m-default.akamaized.net^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||v16m-default.tiktokcdn-us.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||v16m-default.tiktokcdn-us.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||v16m-default.tiktokcdn-us.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||v16m-default.tiktokcdn-eu.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||v16m-default.tiktokcdn-eu.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||v16m-default.tiktokcdn-eu.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||v19-default.tiktokcdn.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||v19-default.tiktokcdn.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||v19-default.tiktokcdn.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
 ! ===== 29. Dec 23 09:33 Live DoT Audit: Obfuscated Ad/Tracker SDKs =====
 ||unioneeu.com^$important
 ||lap-click.tr.line.me^$important
