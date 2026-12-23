@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.23.2
-! Last modified: 2026-12-23 09:46 +07:00
+! Version: 2026.12.23.3
+! Last modified: 2026-12-23 09:56 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3549 (Block: 2547 | Allow: 1002)
+! Total Rules: 3588 (Block: 2586 | Allow: 1002)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||pangle.io^
@@ -3587,8 +3587,10 @@
 ||api.urioy.com^$important
 ! ===== 27. Dec 22 20:26 Melolo Anti-Freeze Close/Error-Handler UI Unblock (Keeps v16m-default Ad Video NXDOMAIN) =====
 @@||lf-main-gecko-source.tiktokcdn.com^$important
-! ===== 28. Dec 23 09:46 DetDev VPS TLS-Fatal-Abort Ad Sinkhole (Works on Pure DNS IP & DoT dot.ws.in.th — Zero Phone Apps!) =====
-! Redirects Pangle/Melolo video-ad CDN (v16m-default) to VPS TLS-Fatal-Abort Sinkhole (140.245.54.20:443 -> SSLPeerUnverifiedException / HTTP 204 in <40ms, avoiding 0.0.0.0/NXDOMAIN network-retry spinner!)
+! ===== 28. Dec 23 09:56 DetDev VPS Smart Ad-Sinkhole V2 (Works on Pure DNS IP, DoT, DoH, DoQ — Zero Phone Apps!) =====
+! Redirects spinner-prone Short-Drama & Mobile Video-Ad CDNs (Pangle/Melolo, Vungle, AppLovin, Mintegral, Unity, InMobi)
+! to DetDev VPS TLS-Fatal-Abort Sinkhole (140.245.54.20:443 -> instant SSLPeerUnverifiedException / HTTP 204 in <40ms,
+! eliminating 0.0.0.0/NXDOMAIN network-retry loading spinner freezes!)
 ||v16m-default.tiktokcdn.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
 ||v16m-default.tiktokcdn.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
 ||v16m-default.tiktokcdn.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
@@ -3604,6 +3606,51 @@
 ||v19-default.tiktokcdn.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
 ||v19-default.tiktokcdn.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
 ||v19-default.tiktokcdn.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||sf16-fe-tos-sg.i18n-pglstatp.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||sf16-fe-tos-sg.i18n-pglstatp.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||sf16-fe-tos-sg.i18n-pglstatp.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||sf16-fe-tos-va.i18n-pglstatp.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||sf16-fe-tos-va.i18n-pglstatp.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||sf16-fe-tos-va.i18n-pglstatp.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||cdn-lb.vungle.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||cdn-lb.vungle.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||cdn-lb.vungle.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||vungle-ads.akamaized.net^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||vungle-ads.akamaized.net^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||vungle-ads.akamaized.net^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||vid.applovin.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||vid.applovin.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||vid.applovin.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||assets.applovin.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||assets.applovin.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||assets.applovin.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||res1.applovin.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||res1.applovin.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||res1.applovin.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||img.applovin.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||img.applovin.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||img.applovin.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||v.mintegral.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||v.mintegral.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||v.mintegral.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||cdn-adn.rayjump.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||cdn-adn.rayjump.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||cdn-adn.rayjump.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||cdn-adn-https.rayjump.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||cdn-adn-https.rayjump.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||cdn-adn-https.rayjump.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||ads-video.unityads.unity3d.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||ads-video.unityads.unity3d.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||ads-video.unityads.unity3d.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||cdn-highwinds.unityads.unity3d.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||cdn-highwinds.unityads.unity3d.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||cdn-highwinds.unityads.unity3d.com^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||l.inmobicdn.net^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||l.inmobicdn.net^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||l.inmobicdn.net^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
+||i.l.inmobicdn.net^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
+||i.l.inmobicdn.net^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
+||i.l.inmobicdn.net^$important,dnstype=HTTPS,dnsrewrite=NOERROR;;
 ! ===== 29. Dec 23 09:33 Live DoT Audit: Obfuscated Ad/Tracker SDKs =====
 ||unioneeu.com^$important
 ||lap-click.tr.line.me^$important
