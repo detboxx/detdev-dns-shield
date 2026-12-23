@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.23.9
+! Version: 2026.12.23.10
 ! Last modified: 2026-12-23 13:05 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3588 (Block: 2577 | Allow: 1011)
+! Total Rules: 3589 (Block: 2576 | Allow: 1013)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||atom-data.io^
@@ -3652,5 +3652,7 @@
 ||ad.kuku.tv^$important,dnsrewrite=NXDOMAIN
 ||ads.kuku.tv^$important,dnsrewrite=NXDOMAIN
 ! ===== 33. Dec 23 13:23 Live Melolo Stick Forensics: Kill Leaked Bigo/NETSTAR Cloaked Ad Domains (sgmbocast.com & tmdak.top -> Instant NXDOMAIN) =====
-||sgmbocast.com^$important,dnsrewrite=NXDOMAIN
 ||tmdak.top^$important,dnsrewrite=NXDOMAIN
+! ===== 34. Dec 23 16:28 Bigo Live Stream Immunity (160920.zip verified bstream.sgmbocast.com = sg.bigo.live 2,537 streams!) =====
+@@||bstream.sgmbocast.com^$important
+@@||sgmbocast.com^$important
