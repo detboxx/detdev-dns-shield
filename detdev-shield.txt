@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.23.4
-! Last modified: 2026-12-23 12:30 +07:00
+! Version: 2026.12.23.5
+! Last modified: 2026-12-23 12:35 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3472 (Block: 2481 | Allow: 991)
+! Total Rules: 3462 (Block: 2471 | Allow: 991)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||atom-data.io^
@@ -1584,7 +1584,6 @@
 @@||v9.tiktokcdn.com^
 ! ===== 6. Mobile HTTPDNS, Telemetry & App Trackers (Audited 2026-12-16) =====
 ||tnc16-alisg.byteoversea.com^
-||tnc31-normal-alisg.isnssdk.com^
 ||mon-va.byteoversea.com^
 ||i.isnssdk.com^
 ||log.tmtreader.com^
@@ -1625,7 +1624,6 @@
 ! ===== PineDrama, Melolo, BigoAds Cloaked & Mobile SDK Update (2026-12-19) =====
 ||bit-cloud.com^
 ||gov-static.tech^
-||tnc*.isnssdk.com^
 ||mon*.byteintlapi.com^
 ||log*.byteintlapi.com^
 ||libravm*.byteintlapi.com^
@@ -2045,7 +2043,6 @@
 ||ad.bilibili.tv^$important
 ||ad.bugaboo.tv^$important
 ||ad.ch3plus.com^$important
-||ad.doubleclick.net^$important
 ||ad.e.kuaishou.com^$important
 ||ad.intl.xiaomi.com^$important
 ||ad.iq.com^$important
@@ -2077,7 +2074,6 @@
 ||adbrix.io^$important
 ||adcolony.com^$important
 ||adcreative.naver.com^$important
-||ade.googlesyndication.com^$important
 ||adfit.kakao.com^$important
 ||adingo.jp^$important
 ||adiscope.com^$important
@@ -2226,7 +2222,6 @@
 ||dm.snssdk.com^$important
 ||dmpcdn.com^$important
 ||doh.iq.com^$important
-||doubleclick.net^$important
 ||doubleverify.com^$important
 ||dramawavead.com^$important
 ||dv.tech^$important
@@ -2263,7 +2258,6 @@
 ||glow.chefdice.xyz^$important
 ||gmxchxpt.tjhdgm.com^$important
 ||googleadservices.com^$important
-||googlesyndication.com^$important
 ||googletagservices.com^$important
 ||gos-api.gos-gsp.io^$important
 ||gromore-ads.com^$important
@@ -2338,7 +2332,6 @@
 ||logs.netflix.com^$important
 ||logservice.agora.io^$important
 ||logservice.wucall.xyz^$important
-||m.doubleclick.net^$important
 ||mcs-va.tiktokv.com^$important
 ||mcs.byteoversea.com^$important
 ||mcs.tiktok.com^$important
@@ -2503,7 +2496,6 @@
 ||tanx.com^$important
 ||telecom.shuzilm.cn^$important
 ||tenmax.io^$important
-||tnc31-normal-alisg.isnssdk.com^$important
 ||tnkfactory.com^$important
 ||tobapplog.tobsnssdk.com^$important
 ||toblog.byteoversea.com^$important
@@ -2537,7 +2529,6 @@
 ||valf.atm.youku.com^$important
 ||verve.net^$important
 ||vervegroupinc.net^$important
-||video-ad-stats.googlesyndication.com^$important
 ||vonneumann.me^$important
 ||voya.world^$important
 ||vpon.com.tw^$important
@@ -2562,7 +2553,6 @@
 ||start.io^
 ||bit-cloud.com^$important
 ||gov-static.tech^$important
-||tnc*.isnssdk.com^$important
 ||mon*.byteintlapi.com^$important
 ||log*.byteintlapi.com^$important
 ||log*.tmtreader.com^$important
