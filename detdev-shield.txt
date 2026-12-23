@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.23.6
-! Last modified: 2026-12-23 12:36 +07:00
+! Version: 2026.12.23.7
+! Last modified: 2026-12-23 13:05 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3464 (Block: 2473 | Allow: 991)
+! Total Rules: 3454 (Block: 2458 | Allow: 996)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||atom-data.io^
@@ -2516,7 +2516,6 @@
 ||trafficjunky.net^$important
 ||tt-bcapi.hb6125.com^$important
 ||udrtld.net^$important
-||ukyuh.tech^$important
 ||ul.sdk.crowd-umlaut.com^$important
 ||unicom.shuzilm.cn^$important
 ||unityads.org^$important
@@ -3384,21 +3383,6 @@
 ! Redirects spinner-prone Short-Drama & Mobile Video-Ad CDNs (Pangle/Melolo, Vungle, AppLovin, Mintegral, Unity, InMobi)
 ! to DetDev VPS TLS-Fatal-Abort Sinkhole (140.245.54.20:443 -> instant SSLPeerUnverifiedException / HTTP 204 in <40ms,
 ! eliminating 0.0.0.0/NXDOMAIN network-retry loading spinner freezes!)
-||v16m-default.tiktokcdn.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
-||v16m-default.tiktokcdn.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
-||v16m-default.tiktokcdn.com^$important,dnstype=HTTPS,dnsrewrite=NXDOMAIN
-||v16m-default.akamaized.net^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
-||v16m-default.akamaized.net^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
-||v16m-default.akamaized.net^$important,dnstype=HTTPS,dnsrewrite=NXDOMAIN
-||v16m-default.tiktokcdn-us.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
-||v16m-default.tiktokcdn-us.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
-||v16m-default.tiktokcdn-us.com^$important,dnstype=HTTPS,dnsrewrite=NXDOMAIN
-||v16m-default.tiktokcdn-eu.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
-||v16m-default.tiktokcdn-eu.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
-||v16m-default.tiktokcdn-eu.com^$important,dnstype=HTTPS,dnsrewrite=NXDOMAIN
-||v19-default.tiktokcdn.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
-||v19-default.tiktokcdn.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
-||v19-default.tiktokcdn.com^$important,dnstype=HTTPS,dnsrewrite=NXDOMAIN
 ||sf16-fe-tos-sg.i18n-pglstatp.com^$important,dnstype=A,dnsrewrite=NOERROR;A;140.245.54.20
 ||sf16-fe-tos-sg.i18n-pglstatp.com^$important,dnstype=AAAA,dnsrewrite=NOERROR;;
 ||sf16-fe-tos-sg.i18n-pglstatp.com^$important,dnstype=HTTPS,dnsrewrite=NXDOMAIN
@@ -3541,3 +3525,10 @@
 ||ogury.co^$important,dnsrewrite=NXDOMAIN
 ||doubleclick.net^$important,dnsrewrite=NXDOMAIN
 ||googlesyndication.com^$important,dnsrewrite=NXDOMAIN
+! ===== 31. Dec 23 13:05 Melolo Zero-Spinner Release (Unblock 1st-Party v16m-default/v19-default + ukyuh.tech NXDOMAIN) =====
+@@||v16m-default.akamaized.net^$important
+@@||v16m-default.tiktokcdn-eu.com^$important
+@@||v16m-default.tiktokcdn-us.com^$important
+@@||v16m-default.tiktokcdn.com^$important
+@@||v19-default.tiktokcdn.com^$important
+||ukyuh.tech^$important,dnsrewrite=NXDOMAIN
