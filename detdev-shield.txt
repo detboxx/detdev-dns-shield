@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.23.8
+! Version: 2026.12.23.9
 ! Last modified: 2026-12-23 13:05 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3594 (Block: 2579 | Allow: 1015)
+! Total Rules: 3588 (Block: 2577 | Allow: 1011)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||atom-data.io^
@@ -2005,7 +2005,6 @@
 ||ad.snssdk.com^$important
 ||ad.tiktok.com^$important
 ||ad.tiktokv.com^$important
-||ad.tmdak.top^$important
 ||ad.toutiao.com^$important
 ||ad.ttmd.video^$important
 ||ad.vuclip.com^$important
@@ -2035,7 +2034,6 @@
 ||ads.mydramawave.com^$important
 ||ads.pinedrama.com^$important
 ||ads.tiktok.com^$important
-||ads.tmdak.top^$important
 ||ads.ttmd.video^$important
 ||ads.unity3d.com^$important
 ||ads.vuclip.com^$important
@@ -2225,7 +2223,6 @@
 ||log.pinedrama.com^$important
 ||log.tiktok.com^$important
 ||log.tiktokv.com^$important
-||log.tmdak.top^$important
 ||log.tmtreader.com^$important
 ||log.ttmd.video^$important
 ||log.v2.hunantv.com^$important
@@ -2387,7 +2384,6 @@
 ||tr.facebook.com^$important
 ||trace.mydramawave.com^$important
 ||track.pinedrama.com^$important
-||track.tmdak.top^$important
 ||track.ttmd.video^$important
 ||tracker.iq.com^$important
 ||tracking.intl.miui.com^$important
@@ -2539,7 +2535,6 @@
 @@||blued.com^$important
 @@||bopitbe.com^$important
 @@||bot.or.th^$important
-@@||bstream.sgmbocast.com^$important
 @@||bsync*.tiktokv.com^$important
 @@||bualuang.co.th^$important
 @@||bualuang.com^$important
@@ -2663,7 +2658,6 @@
 @@||notifications.googleapis.com^$important
 @@||nr-data.net^$important
 @@||ohmi-design.com^$important
-@@||okdeq-bh.tmdak.top^$important
 @@||one.google.com^$important
 @@||onfido.com^$important
 @@||online-metrix.net^$important
@@ -2725,7 +2719,6 @@
 @@||sf16-ies-music*.tiktokcdn.com^$important
 @@||sf16-ttmd.tiktokcdn.com^$important
 @@||sfcinemacity.com^$important
-@@||sgmbocast.com^$important
 @@||shield.com^$important
 @@||siamphone.com^$important
 @@||sift.com^$important
@@ -2912,7 +2905,6 @@
 @@||telesco.pe^
 @@||thaigov.go.th^
 @@||ti.live^
-@@||tmdak.top^
 @@||translate.googleapis.com^
 @@||ttvnw.net^
 @@||twimg.com^
@@ -3659,3 +3651,6 @@
 ||ads.microdrama.tv^$important,dnsrewrite=NXDOMAIN
 ||ad.kuku.tv^$important,dnsrewrite=NXDOMAIN
 ||ads.kuku.tv^$important,dnsrewrite=NXDOMAIN
+! ===== 33. Dec 23 13:23 Live Melolo Stick Forensics: Kill Leaked Bigo/NETSTAR Cloaked Ad Domains (sgmbocast.com & tmdak.top -> Instant NXDOMAIN) =====
+||sgmbocast.com^$important,dnsrewrite=NXDOMAIN
+||tmdak.top^$important,dnsrewrite=NXDOMAIN
