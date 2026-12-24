@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.23.11
-! Last modified: 2026-12-23 17:58 +07:00
+! Version: 2026.12.24.1
+! Last modified: 2026-12-24 14:05 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3589 (Block: 2574 | Allow: 1015)
+! Total Rules: 3597 (Block: 2579 | Allow: 1018)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||atom-data.io^
@@ -3657,3 +3657,12 @@
 ! ===== 34. Dec 23 16:28 Bigo Live Stream Immunity (160920.zip verified bstream.sgmbocast.com = sg.bigo.live 2,537 streams!) =====
 @@||bstream.sgmbocast.com^$important
 @@||sgmbocast.com^$important
+! ===== 35. Dec 24 Curated Thai Ad/Tracker Shield + CapCut Core API Immunity =====
+||adforbet.com^
+||ft99.b-cdn.net^
+||publish.iptvz.net^
+||stat.in.th^
+||truehits.net^
+@@||editor32-normal-sg.capcutapi.com^$important
+@@||passport32-normal-sg.capcutapi.com^$important
+@@||commerce32-normal-sg.capcutapi.com^$important
