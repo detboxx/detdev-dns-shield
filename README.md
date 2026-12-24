@@ -7,7 +7,7 @@
 | ไฟล์ | หน้าที่หลัก | ขอบเขตปัจจุบัน |
 | :--- | :--- | :--- |
 | [`detdev-shield.txt`](./detdev-shield.txt) | **AdGuard Home Master Filter** — บล็อกโฆษณาแอปซีรีส์สั้น, TikTok, Smart-TV, Tracker ค่ายมือถือ + Whitelist ธนาคารไทย & แอปสำคัญ | **3,597 กฎ** (`Block: 2,579` \| `Allow: 1,018`) — v2026.12.24.1 |
-| [`detdev-rpz-ip.conf`](./detdev-rpz-ip.conf) | **RPZ-IP + Deep CNAME + Type-65 ECH Strip + AdProxy Rules** — กฎดัก IP โฆษณาดิบ, HTTPDNS Bypass, CNAME Cloaking และ Allowlist แอปไทย, CapCut & YouTube เต็มชุด | `9` CIDRs (`8` Exact `/32` + `1` `/24`), `84` CNAME Suffixes, `53` Allowlist Suffixes |
+| [`detdev-rpz-ip.conf`](./detdev-rpz-ip.conf) | **RPZ-IP + Deep CNAME + Type-65 ECH Strip + AdProxy Rules** — กฎดัก IP โฆษณาดิบ, HTTPDNS Bypass, CNAME Cloaking และ Allowlist แอปไทย, CapCut & YouTube เต็มชุด | `9` CIDRs (`8` Exact `/32` + `1` `/24`), `80` CNAME Suffixes, `53` Allowlist Suffixes |
 | [`proxy.pac`](./proxy.pac) | **Ultra-Smooth Zero-407 Zero-Quota PAC (v2.2.0-SMOOTH)** — ลื่น 100% ทุกค่ายเน็ต (AIS/True/DTAC/TOT/4G/5G) ไม่ต้องปลดล็อก IP, YouTube/วิดีโอ/แอปไทย `DIRECT`, โฆษณา/IP โฆษณาดิบตัดทิ้ง `<0.1ms` | `8` Exact IPs, `1` Subnet, `95` Ad Suffixes, `53` Allowlist Suffixes |
 | [`proxy-watch.pac`](./proxy-watch.pac) | **Raw-IP Auto-Discovery Watcher PAC (v2.2.0-WATCH)** — โหมดเสริมสำหรับดักจับ IP โฆษณาดิบหน้าใหม่เข้า VPS Watcher (ใช้เมื่อต้องการเก็บ Log IP ใหม่) | `8` Exact IPs, `1` Subnet, `95` Ad Suffixes, `53` Allowlist Suffixes |
 | [`detdev-ip-shield.txt`](./detdev-ip-shield.txt) | **Verified Pure-Ad Direct-IP List** — รายชื่อ IPv4 โฆษณาดิบที่ผ่านการคัดกรองแล้ว (0% Shared CDN) | `4` Verified Pure-Ad IPv4 (`/32`) |
