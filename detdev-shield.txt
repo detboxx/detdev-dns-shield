@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: DetDev Master DNS Shield
 ! Description: Curated Thailand, Mobile App, Short-Drama, TikTok, Smart-TV & Tracker DNS Shield with Essential Thai Banking & App Whitelist (By DetDev)
-! Version: 2026.12.24.1
-! Last modified: 2026-12-24 14:05 +07:00
+! Version: 2026.12.24.2
+! Last modified: 2026-12-24 14:15 +07:00
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/detboxx/detdev-dns-shield
 ! License: MIT
 ! Author: DetDev (detboxx)
-! Total Rules: 3597 (Block: 2579 | Allow: 1018)
+! Total Rules: 3596 (Block: 2578 | Allow: 1018)
 ! ----------------------------------------------------------------------
 ! ===== 1. PineDrama & Short Drama Ad Mediation Networks (Auto-Skip Engine) =====
 ||atom-data.io^
@@ -70,8 +70,7 @@
 ||httpdns.*.bytedance.com^$important
 ||httpdns.*.isnssdk.com^$important
 ||httpdns.*.tmtreader.com^$important
-! ===== 10. Verified Direct-IP Ad-Bypass Response Shield (Syncs Home PANGLE_IP_SHIELD -> VPS3/4 AdGuard Home IP-Response Block) =====
-||71.18.93.239^$important
+! ===== 10. Verified Direct-IP Ad-Bypass Response Shield (71.18.93.239 moved to domain-aware detdev-rpz-ip v1.1.0-TURBO so CapCut core APIs never break!) =====
 ||71.18.93.248^$important
 ! ===== 11. Dec 20 15:45 Hourly Audit: Umlaut Crowd-Telemetry Akamai Fallback =====
 ||crwd-42.akamaized.net^

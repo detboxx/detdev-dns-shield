@@ -2,9 +2,9 @@
 # Source: Curated from Home Cluster (Node 0) + AdGuard VPN Forensic Logs
 # Format: One verified pure-ad IPv4 address per line (ZERO shared legit/CDN IPs!)
 # Used by: Home Router PANGLE_IP_SHIELD (iptables SYN reset) & mirrored into detdev-shield.txt (AdGuard Home IP-response block)
-# Version: 2026.12.20.5
-# Last modified: 2026-12-20 15:04 +07:00
-71.18.93.239
+# Version: 2026.12.24.2
+# Last modified: 2026-12-24 14:15 +07:00
+# Note: 71.18.93.239 is handled domain-aware by detdev-rpz-ip v1.1.0-TURBO (blocks Pangle ads while allowing CapCut core APIs!)
 71.18.93.248
 34.102.215.99
 34.95.98.176
